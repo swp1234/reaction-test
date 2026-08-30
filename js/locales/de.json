@@ -5,7 +5,7 @@
   "header": {
     "title": "Reaktionszeittest",
     "name": "Reaktionszeittest",
-    "subtitle": "In welchem Perzentil liegt Ihre Nervenerreaktionsgeschwindigkeit?"
+    "subtitle": "Fünf Browser-Messungen auf diesem Gerät"
   },
   "intro": {
     "title": "Reaktionszeittest",
@@ -14,8 +14,7 @@
     "step1": "Lesen Sie 'Bitte warten...' auf dem roten Hintergrund",
     "step2": "Tippen Sie sofort, wenn der Bildschirm grün wird und 'Jetzt!' anzeigt",
     "step3": "Ihre Reaktionszeit wird in Millisekunden gemessen",
-    "step4": "Nach 5 Messungen überprüfen Sie Ihren Durchschnitt und Ihre Note",
-    "gradePreview": "Notenstandards",
+    "step4": "Nach 5 Messungen siehst du Mittelwert und Einzelrunden.",
     "startButton": "🎬 Test starten"
   },
   "game": {
@@ -28,90 +27,14 @@
   "results": {
     "title": "Test abgeschlossen!",
     "averageTime": "Durchschnittliche Reaktionszeit",
-    "topPercent": "Top {percent}",
     "detailedStats": "Messdatensätze",
     "round": "Runde",
     "shareButton": "📤 Ergebnisse teilen",
     "shareTitle": "Reaktionszeittest",
-    "shareText": "Meine durchschnittliche Reaktionszeit beträgt {avgTime}ms ({gradeName})! Wie ist deine?",
+    "shareText": "Mein Mittelwert aus fünf Messungen war {avgTime}ms. Gerät und Bedingungen beeinflussen den Wert.",
     "copiedToClipboard": "Ergebnis in die Zwischenablage kopiert.",
     "retryButton": "🔄 Erneut versuchen",
     "bestLabel": "Bester"
-  },
-  "grades": {
-    "superhuman": "Übermenschlich",
-    "veryFast": "Sehr schnell",
-    "fast": "Schnell",
-    "normal": "Normal",
-    "slow": "Langsam"
-  },
-  "premium": {
-    "analysisButton": "🧠 KI-Analyse des Nervenerreaktionstyps",
-    "modalTitle": "KI-Analyse des Nervenerreaktionstyps",
-    "closeButton": "Schließen",
-    "reactionType": "Reaktionstyp",
-    "personalityTraits": "Persönlichkeitsmerkmale",
-    "suitableCareers": "Geeignete Karrieren",
-    "improvement": "Verbesserungsvorschläge",
-    "dataAnalysis": "Datenanalyse",
-    "averageTime": "Durchschnittliche Reaktionszeit",
-    "variance": "Varianz",
-    "consistency": "Konsistenz",
-    "veryConsistent": "Sehr konsistent",
-    "consistent": "Konsistent",
-    "somewhat": "Einigermaßen konsistent",
-    "inconsistent": "Inkonsistent",
-    "improvementSuggestion": "Ausreichend Schlaf, Ruhe und Stressabbau durch Meditation oder Bewegung können zur Verbesserung der Reaktionszeit beitragen.",
-    "analysis": {
-      "superhuman": {
-        "type": "Übermenschlicher Reaktionstyp",
-        "description": "Ihre Reaktionsgeschwindigkeit liegt weit über dem Durchschnitt. Dies deutet auf eine herausragende Nervenleitgeschwindigkeit und sofortige Entscheidungsfähigkeit hin.",
-        "traits": "Extreme Konzentration,Schnelle Entscheidungsfindung,Ausgezeichnete Reflexe,Sport-/Gaming-Talent",
-        "career": "Profi-Gamer,Sportler,Pilot,Chirurg"
-      },
-      "veryFast": {
-        "type": "Sehr schneller Reaktionstyp",
-        "description": "Ihre Reaktionsgeschwindigkeit ist viel schneller als der Durchschnitt. Sie haben wahrscheinlich eine hohe neuronale Effizienz und gute Konzentration.",
-        "traits": "Hohe Konzentration,Schnelle Lernfähigkeit,Gute Reflexe,Ausgezeichnete Anpassungsfähigkeit",
-        "career": "Programmierer,Designer,Sportler,Militär"
-      },
-      "fast": {
-        "type": "Schneller Reaktionstyp",
-        "description": "Ihre Reaktionsgeschwindigkeit liegt über dem Durchschnitt. Dies deutet auf ein gesundes Nervensystem und gute Aufmerksamkeit hin.",
-        "traits": "Gute Aufmerksamkeit,Agilität,Stabile Reaktionen,Konstante Leistung",
-        "career": "Spezialist,Manager,Gesundheitsfachkraft,Techniker"
-      },
-      "normal": {
-        "type": "Normaler Reaktionstyp",
-        "description": "Ihre Reaktionsgeschwindigkeit liegt im normalen Bereich. Dies zeigt eine normale Nervensystemfunktion und ausreichende Konzentration an.",
-        "traits": "Stabile Leistung,Ausreichende Konzentration,Ausgewogene Reaktionen,Zuverlässigkeit",
-        "career": "Vielseitige Anpassung,Management/Koordination,Büroarbeit,Pädagoge"
-      },
-      "slow": {
-        "type": "Langsamer Reaktionstyp",
-        "description": "Ihre Reaktionsgeschwindigkeit liegt unter dem Durchschnitt. Dies kann durch Müdigkeit, Stress oder Ablenkung verursacht werden.",
-        "traits": "Sorgfältiges Urteil,Tiefes Denken,Zuverlässige Leistung,Systematischer Ansatz",
-        "career": "Analyst,Forscher,Theoretiker,Planer",
-        "improvement": "Ausreichend Schlaf und Ruhe sowie Stressabbau durch Meditation oder Bewegung können zur Verbesserung der Reaktionsgeschwindigkeit beitragen."
-      }
-    }
-  },
-  "recommendations": {
-    "title": "Versuchen Sie auch diese",
-    "quizApp": "Wissensquiz",
-    "quizDesc": "100 Allgemeinwissens-Fragen!",
-    "dreamFortune": "Traumdeutung/Vermögen",
-    "dreamDesc": "Das Vermögen von heute!",
-    "mbtiLove": "MBTI-Kompatibilität",
-    "mbtiDesc": "Passen wir zusammen?",
-    "emotionTemp": "Gefühlsthermometer",
-    "emotionDesc": "Wie ist mein Gefühl?",
-    "dday": "D-Day-Zähler",
-    "ddayDesc": "Verbleibende Tage berechnen!",
-    "lottery": "Lottozahlengenerator",
-    "lotteryDesc": "Ihre Glückszahlen!",
-    "whiteNoise": "Weißes Rauschen",
-    "whiteNoiseDesc": "Schlaf-Wiedergabeliste!"
   },
   "mode": {
     "classic": "Klassisch",
@@ -127,19 +50,19 @@
     "consistency": "Konsistenz",
     "progressTitle": "Schwierigkeitsfortschritt"
   },
-  "ads": {
-    "banner": "Werberaum",
-    "interstitial": "Anzeige",
-    "closeButton": "Schließen"
-  },
   "result": {
-    "moreTests": "Mehr Tests entdecken",
-    "percentileStat": "Nur <strong>{percent}%</strong> der Teilnehmer haben Ihre Reaktionsgeschwindigkeit"
+    "moreTests": "Mehr Tests entdecken"
   },
   "related": {
     "iqTest": "IQ-Test",
     "brainType": "Gehirntyp",
     "typingSpeed": "Tippgeschwindigkeit",
     "colorBlindness": "Farbenblindheit"
+  },
+  "trust": {
+    "title": "Über diese Messung",
+    "copy": "Diese Aktivität zeigt nur fünf Browser-Messungen. Bildschirm, Browser, Eingabegerät, Auslastung, Erwartung und Übung können die Werte verändern. Sie ist kein medizinischer Test, Perzentil, Intelligenzwert oder Nachweis sportlicher bzw. spielerischer Fähigkeiten.",
+    "privacy": "Rundenzeiten und Mittelwert bleiben auf diesem Gerät und werden nicht an Analytics gesendet.",
+    "result": "Vergleiche Wiederholungen nur auf demselben Gerät unter gleichen Bedingungen. Das Ergebnis vergleicht dich nicht mit einer Population."
   }
 }

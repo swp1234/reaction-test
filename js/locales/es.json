@@ -5,7 +5,7 @@
   "header": {
     "title": "Prueba de Tiempo de Reacción",
     "name": "Prueba de Tiempo de Reacción",
-    "subtitle": "¿En qué percentil está tu velocidad de reacción neuronal?"
+    "subtitle": "Cinco mediciones del navegador en este dispositivo"
   },
   "intro": {
     "title": "Prueba de Tiempo de Reacción",
@@ -14,8 +14,7 @@
     "step1": "Lee 'Por favor espere...' en el fondo rojo",
     "step2": "Toca inmediatamente cuando la pantalla se vuelva verde y muestre '¡Ahora!'",
     "step3": "Tu tiempo de reacción se medirá en milisegundos",
-    "step4": "Después de 5 mediciones, verifica tu promedio y calificación",
-    "gradePreview": "Estándares de Calificación",
+    "step4": "Tras 5 mediciones, revisa el promedio y cada ronda.",
     "startButton": "🎬 Iniciar Prueba"
   },
   "game": {
@@ -28,90 +27,14 @@
   "results": {
     "title": "¡Prueba Completada!",
     "averageTime": "Tiempo Promedio de Reacción",
-    "topPercent": "Top {percent}",
     "detailedStats": "Registros de Medición",
     "round": "Ronda",
     "shareButton": "📤 Compartir Resultado",
     "shareTitle": "Prueba de Tiempo de Reacción",
-    "shareText": "Mi tiempo promedio de reacción es {avgTime}ms ({gradeName}). ¿Y el tuyo?",
+    "shareText": "Mi promedio de cinco mediciones fue {avgTime}ms. El dispositivo y las condiciones afectan el valor.",
     "copiedToClipboard": "Resultado copiado al portapapeles.",
     "retryButton": "🔄 Intentar Nuevamente",
     "bestLabel": "Mejor"
-  },
-  "grades": {
-    "superhuman": "Sobrehumano",
-    "veryFast": "Muy Rápido",
-    "fast": "Rápido",
-    "normal": "Normal",
-    "slow": "Lento"
-  },
-  "premium": {
-    "analysisButton": "🧠 Análisis de Tipo de Reacción Neuronal IA",
-    "modalTitle": "Análisis de Tipo de Reacción Neuronal IA",
-    "closeButton": "Cerrar",
-    "reactionType": "Tipo de Reacción",
-    "personalityTraits": "Rasgos de Personalidad",
-    "suitableCareers": "Carreras Adecuadas",
-    "improvement": "Sugerencias de Mejora",
-    "dataAnalysis": "Análisis de Datos",
-    "averageTime": "Tiempo Promedio de Reacción",
-    "variance": "Variación",
-    "consistency": "Consistencia",
-    "veryConsistent": "Muy Consistente",
-    "consistent": "Consistente",
-    "somewhat": "Algo Consistente",
-    "inconsistent": "Inconsistente",
-    "improvementSuggestion": "El sueño adecuado, el descanso y el alivio del estrés a través de la meditación o el ejercicio pueden ayudar a mejorar el tiempo de reacción.",
-    "analysis": {
-      "superhuman": {
-        "type": "Tipo de Reacción Sobrehumana",
-        "description": "Tu velocidad de reacción supera con creces el promedio. Esto sugiere una velocidad de transmisión neuronal excepcional y capacidad de decisión inmediata.",
-        "traits": "Concentración extrema,Toma de decisiones rápida,Excelentes reflejos,Talento deportivo/gaming",
-        "career": "Jugador profesional,Deportista,Piloto,Cirujano"
-      },
-      "veryFast": {
-        "type": "Tipo de Reacción Muy Rápida",
-        "description": "Tu velocidad de reacción es mucho más rápida que la media. Es probable que tengas alta eficiencia neuronal y buena concentración.",
-        "traits": "Alta concentración,Aprendizaje rápido,Buenos reflejos,Excelente adaptabilidad",
-        "career": "Programador,Diseñador,Deportista,Militar"
-      },
-      "fast": {
-        "type": "Tipo de Reacción Rápida",
-        "description": "Tu velocidad de reacción es superior al promedio. Esto indica un sistema nervioso saludable y buena atención.",
-        "traits": "Buena atención,Agilidad,Reacciones estables,Rendimiento consistente",
-        "career": "Especialista,Gerente,Profesional de la salud,Técnico"
-      },
-      "normal": {
-        "type": "Tipo de Reacción Normal",
-        "description": "Tu velocidad de reacción está dentro del rango normal. Esto indica un funcionamiento normal del sistema nervioso y concentración adecuada.",
-        "traits": "Rendimiento estable,Concentración adecuada,Reacciones equilibradas,Fiabilidad",
-        "career": "Adaptación versátil,Gestión/coordinación,Trabajo de oficina,Educador"
-      },
-      "slow": {
-        "type": "Tipo de Reacción Lenta",
-        "description": "Tu velocidad de reacción es más lenta que el promedio. Esto puede ser causado por fatiga, estrés o distracción.",
-        "traits": "Juicio cuidadoso,Pensamiento profundo,Rendimiento fiable,Enfoque sistemático",
-        "career": "Analista,Investigador,Teórico,Planificador",
-        "improvement": "El sueño adecuado y el descanso, y el alivio del estrés mediante meditación o ejercicio pueden ayudar a mejorar la velocidad de reacción."
-      }
-    }
-  },
-  "recommendations": {
-    "title": "Prueba También Estas",
-    "quizApp": "Quiz de Conocimientos",
-    "quizDesc": "¡100 preguntas de cultura general!",
-    "dreamFortune": "Interpretación de Sueños/Fortuna",
-    "dreamDesc": "¡La fortuna de hoy!",
-    "mbtiLove": "Compatibilidad MBTI",
-    "mbtiDesc": "¿Somos compatibles?",
-    "emotionTemp": "Termómetro de Emociones",
-    "emotionDesc": "¿Cuál es mi sentimiento?",
-    "dday": "Contador D-Day",
-    "ddayDesc": "¡Calcula los días restantes!",
-    "lottery": "Generador de Números de Lotería",
-    "lotteryDesc": "¡Tus números de suerte!",
-    "whiteNoise": "Ruido Blanco",
-    "whiteNoiseDesc": "¡Playlist para dormir!"
   },
   "mode": {
     "classic": "Clásico",
@@ -127,19 +50,19 @@
     "consistency": "Consistencia",
     "progressTitle": "Progreso de Dificultad"
   },
-  "ads": {
-    "banner": "Espacio Publicitario",
-    "interstitial": "Publicidad",
-    "closeButton": "Cerrar"
-  },
   "result": {
-    "moreTests": "Explorar más tests",
-    "percentileStat": "Solo el <strong>{percent}%</strong> de los participantes tiene tu velocidad de reacción"
+    "moreTests": "Explorar más tests"
   },
   "related": {
     "iqTest": "Test de IQ",
     "brainType": "Tipo de cerebro",
     "typingSpeed": "Velocidad de escritura",
     "colorBlindness": "Daltonismo"
+  },
+  "trust": {
+    "title": "Sobre esta medición",
+    "copy": "Esta actividad solo muestra cinco mediciones del navegador. La pantalla, el navegador, el dispositivo de entrada, la carga, la anticipación y la práctica pueden cambiar los valores. No es una prueba médica, percentil, puntuación de inteligencia ni prueba de capacidad deportiva o de juego.",
+    "privacy": "Los tiempos y el promedio quedan en este dispositivo y no se envían a analítica.",
+    "result": "Compara intentos repetidos solo con el mismo dispositivo y condiciones. El resultado no te compara con una población."
   }
 }

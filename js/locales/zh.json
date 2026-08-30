@@ -5,7 +5,7 @@
   "header": {
     "title": "反应速度测试",
     "name": "反应速度测试",
-    "subtitle": "你的神经反应速度在前百分之几?"
+    "subtitle": "在本设备进行5次浏览器测量"
   },
   "intro": {
     "title": "反应速度测试",
@@ -14,8 +14,7 @@
     "step1": "在红色背景上看到'请等待...'",
     "step2": "屏幕变绿并显示'现在!'时立即点击",
     "step3": "反应时间将以毫秒为单位测量",
-    "step4": "5次测量后,查看平均值和等级",
-    "gradePreview": "等级标准",
+    "step4": "完成5次测量后查看平均值和每轮记录。",
     "startButton": "🎬 开始测试"
   },
   "game": {
@@ -28,90 +27,14 @@
   "results": {
     "title": "测试完成!",
     "averageTime": "平均反应时间",
-    "topPercent": "前 {percent}",
     "detailedStats": "测量记录",
     "round": "轮次",
     "shareButton": "📤 分享结果",
     "shareTitle": "反应速度测试",
-    "shareText": "我的平均反应时间是 {avgTime}ms ({gradeName})!你的呢?",
+    "shareText": "我在本设备完成5次测量，平均为{avgTime}ms。设备和条件会影响数值。",
     "copiedToClipboard": "结果已复制到剪贴板。",
     "retryButton": "🔄 重新尝试",
     "bestLabel": "最佳"
-  },
-  "grades": {
-    "superhuman": "超人类",
-    "veryFast": "非常快",
-    "fast": "快",
-    "normal": "普通",
-    "slow": "慢"
-  },
-  "premium": {
-    "analysisButton": "🧠 AI 神经反应类型分析",
-    "modalTitle": "AI 神经反应类型分析",
-    "closeButton": "关闭",
-    "reactionType": "反应类型",
-    "personalityTraits": "性格特征",
-    "suitableCareers": "适合职业",
-    "improvement": "改进建议",
-    "dataAnalysis": "数据分析",
-    "averageTime": "平均反应时间",
-    "variance": "差异",
-    "consistency": "一致性",
-    "veryConsistent": "非常一致",
-    "consistent": "一致",
-    "somewhat": "有一定一致性",
-    "inconsistent": "不一致",
-    "improvementSuggestion": "充足的睡眠和休息,以及通过冥想或运动进行压力缓解可以帮助改善反应时间。",
-    "analysis": {
-      "superhuman": {
-        "type": "超人反应类型",
-        "description": "您的反应速度远超平均水平。这表明您具有出色的神经传导速度和即时判断力。",
-        "traits": "极度集中力,快速决策,出色的反射神经,运动/游戏天赋",
-        "career": "职业玩家,运动员,飞行员,外科医生"
-      },
-      "veryFast": {
-        "type": "非常快的反应类型",
-        "description": "您的反应速度比普通人快得多。您很可能具有高神经效率和良好的专注力。",
-        "traits": "高度集中力,快速学习能力,良好的反射神经,出色的适应力",
-        "career": "程序员,设计师,运动员,军人"
-      },
-      "fast": {
-        "type": "快速反应类型",
-        "description": "您的反应速度高于平均水平。这表明您拥有健康的神经系统和良好的注意力。",
-        "traits": "良好的注意力,敏捷性,稳定的反应,一致的性能",
-        "career": "专业人士,管理者,医疗人员,技术人员"
-      },
-      "normal": {
-        "type": "正常反应类型",
-        "description": "您的反应速度在正常范围内。这表明正常的神经系统功能和适当的专注力。",
-        "traits": "稳定的性能,适当的专注力,均衡的反应,可靠性",
-        "career": "多领域适应,管理/协调角色,办公室工作,教育者"
-      },
-      "slow": {
-        "type": "慢速反应类型",
-        "description": "您的反应速度低于平均水平。这可能是由疲劳、压力或注意力分散引起的。",
-        "traits": "谨慎判断,深度思考,可靠的性能,系统化方法",
-        "career": "分析师,研究员,理论家,规划师",
-        "improvement": "充足的睡眠和休息，通过冥想或运动进行压力缓解可以帮助提高反应速度。"
-      }
-    }
-  },
-  "recommendations": {
-    "title": "也试试这些",
-    "quizApp": "知识竞答",
-    "quizDesc": "100道常识题!",
-    "dreamFortune": "梦境运势",
-    "dreamDesc": "今日运势!",
-    "mbtiLove": "MBTI 配对",
-    "mbtiDesc": "我们合得来吗?",
-    "emotionTemp": "情绪温度",
-    "emotionDesc": "我的感受?",
-    "dday": "D-Day 计数器",
-    "ddayDesc": "计算剩余天数!",
-    "lottery": "彩票号码生成器",
-    "lotteryDesc": "你的幸运号码!",
-    "whiteNoise": "白噪音",
-    "whiteNoiseDesc": "睡眠播放列表!"
   },
   "mode": {
     "classic": "经典",
@@ -127,19 +50,19 @@
     "consistency": "一致性",
     "progressTitle": "难度进度"
   },
-  "ads": {
-    "banner": "广告区域",
-    "interstitial": "广告",
-    "closeButton": "关闭"
-  },
   "result": {
-    "moreTests": "探索更多测试",
-    "percentileStat": "只有<strong>{percent}%</strong>的参与者拥有你的反应速度"
+    "moreTests": "探索更多测试"
   },
   "related": {
     "iqTest": "IQ测试",
     "brainType": "大脑类型",
     "typingSpeed": "打字速度",
     "colorBlindness": "色盲测试"
+  },
+  "trust": {
+    "title": "关于这次测量",
+    "copy": "本活动只显示浏览器中的5次测量。屏幕、浏览器、输入设备、后台负载、预判和练习都会改变数值。它不是医学测试、百分位、智力分数，也不能证明运动或游戏能力。",
+    "privacy": "每轮时间和平均值只保留在本设备，不会发送到分析系统。",
+    "result": "只比较同一设备和相同条件下的重复结果；本结果不与他人或总体比较。"
   }
 }

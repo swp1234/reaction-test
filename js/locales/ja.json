@@ -5,7 +5,7 @@
   "header": {
     "title": "反応速度テスト",
     "name": "反応速度テスト",
-    "subtitle": "あなたの神経反応速度は上位何%?"
+    "subtitle": "この端末で5回のブラウザ測定"
   },
   "intro": {
     "title": "反応速度テスト",
@@ -14,8 +14,7 @@
     "step1": "赤い背景の「お待ちください...」を読む",
     "step2": "画面が緑色に変わり「今!」と表示されたらすぐにタップする",
     "step3": "反応時間がミリ秒単位で測定されます",
-    "step4": "5回測定後、平均反応速度とグレードを確認する",
-    "gradePreview": "グレード基準",
+    "step4": "5回測定した後、平均と各回の記録を確認します。",
     "startButton": "🎬 テストを開始"
   },
   "game": {
@@ -28,90 +27,14 @@
   "results": {
     "title": "テスト完了!",
     "averageTime": "平均反応時間",
-    "topPercent": "上位 {percent}",
     "detailedStats": "測定記録",
     "round": "ラウンド",
     "shareButton": "📤 結果をシェア",
     "shareTitle": "反応速度テスト",
-    "shareText": "私の平均反応時間は{avgTime}ms ({gradeName})です!あなたはどうですか?",
+    "shareText": "この端末で5回測定した平均は{avgTime}msでした。端末と条件で値は変わります。",
     "copiedToClipboard": "結果がクリップボードにコピーされました。",
     "retryButton": "🔄 もう一度挑戦",
     "bestLabel": "ベスト"
-  },
-  "grades": {
-    "superhuman": "超人的",
-    "veryFast": "非常に速い",
-    "fast": "速い",
-    "normal": "普通",
-    "slow": "遅い"
-  },
-  "premium": {
-    "analysisButton": "🧠 AI神経反応タイプ分析",
-    "modalTitle": "AI神経反応タイプ分析",
-    "closeButton": "閉じる",
-    "reactionType": "反応タイプ",
-    "personalityTraits": "性格特性",
-    "suitableCareers": "適職",
-    "improvement": "改善提案",
-    "dataAnalysis": "データ分析",
-    "averageTime": "平均反応時間",
-    "variance": "分散",
-    "consistency": "一貫性",
-    "veryConsistent": "非常に一貫している",
-    "consistent": "一貫している",
-    "somewhat": "ある程度一貫している",
-    "inconsistent": "一貫していない",
-    "improvementSuggestion": "十分な睡眠と休息、瞑想や運動によるストレス軽減は反応時間の改善に役立つ可能性があります。",
-    "analysis": {
-      "superhuman": {
-        "type": "超人的反応タイプ",
-        "description": "あなたの反応速度は平均をはるかに超えています。これは優れた神経伝達速度と即座の判断力を示唆しています。",
-        "traits": "極度の集中力,素早い意思決定,優れた反射神経,スポーツ/ゲームの才能",
-        "career": "プロゲーマー,スポーツ選手,パイロット,外科医"
-      },
-      "veryFast": {
-        "type": "非常に速い反応タイプ",
-        "description": "あなたの反応速度は一般の人よりはるかに速いです。高い神経効率と良好な集中力を持っている可能性が高いです。",
-        "traits": "高い集中力,速い学習能力,良い反射神経,優れた適応力",
-        "career": "プログラマー,デザイナー,スポーツ選手,軍人"
-      },
-      "fast": {
-        "type": "速い反応タイプ",
-        "description": "あなたの反応速度は平均より速いです。これは健康な神経系と良好な注意力を意味します。",
-        "traits": "良い注意力,敏捷性,安定した反応,一貫したパフォーマンス",
-        "career": "専門家,管理者,医療従事者,技術者"
-      },
-      "normal": {
-        "type": "普通の反応タイプ",
-        "description": "あなたの反応速度は正常な範囲内です。正常な神経系の機能と適切な集中力を示しています。",
-        "traits": "安定したパフォーマンス,適切な集中力,バランスの取れた反応,信頼性",
-        "career": "多方面への適応,管理/調整役,事務職,教育者"
-      },
-      "slow": {
-        "type": "遅い反応タイプ",
-        "description": "あなたの反応速度は平均より遅いです。これは疲労、ストレス、または注意力の散漫が原因である可能性があります。",
-        "traits": "慎重な判断,深い思考力,信頼性のあるパフォーマンス,体系的アプローチ",
-        "career": "アナリスト,研究者,理論家,プランナー",
-        "improvement": "十分な睡眠と休息、瞑想や運動によるストレス解消が反応速度の向上に役立つ可能性があります。"
-      }
-    }
-  },
-  "recommendations": {
-    "title": "これも試してみてください",
-    "quizApp": "知識クイズ",
-    "quizDesc": "100問の一般常識問題!",
-    "dreamFortune": "夢占い/運勢",
-    "dreamDesc": "今日の運勢!",
-    "mbtiLove": "MBTI相性",
-    "mbtiDesc": "相性はいい?",
-    "emotionTemp": "感情温度計",
-    "emotionDesc": "私の気持ちは?",
-    "dday": "D-Dカウンター",
-    "ddayDesc": "残り日数を計算!",
-    "lottery": "ロト番号ジェネレーター",
-    "lotteryDesc": "あなたのラッキーナンバー!",
-    "whiteNoise": "ホワイトノイズ",
-    "whiteNoiseDesc": "睡眠プレイリスト!"
   },
   "mode": {
     "classic": "クラシック",
@@ -127,19 +50,19 @@
     "consistency": "一貫性",
     "progressTitle": "難易度進行"
   },
-  "ads": {
-    "banner": "広告エリア",
-    "interstitial": "広告",
-    "closeButton": "閉じる"
-  },
   "result": {
-    "moreTests": "もっとテストを試す",
-    "percentileStat": "参加者の<strong>{percent}%</strong>だけがあなたと同じ反応速度を持っています"
+    "moreTests": "もっとテストを試す"
   },
   "related": {
     "iqTest": "IQテスト",
     "brainType": "脳タイプ",
     "typingSpeed": "タイピング速度",
     "colorBlindness": "色覚テスト"
+  },
+  "trust": {
+    "title": "この測定について",
+    "copy": "この体験はブラウザ上の5回の測定値だけを表示します。画面、ブラウザ、入力機器、端末負荷、予測、練習によって値は変わります。医療検査、パーセンタイル、知能スコア、競技・ゲーム能力の証明ではありません。",
+    "privacy": "各回の時間と平均値はこの端末だけに残り、解析には送信されません。",
+    "result": "同じ端末・同じ条件で繰り返した結果だけを比較してください。他人や母集団との比較ではありません。"
   }
 }

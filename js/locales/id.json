@@ -5,7 +5,7 @@
   "header": {
     "title": "Tes Waktu Reaksi",
     "name": "Tes Waktu Reaksi",
-    "subtitle": "Kecepatan reaksi saraf Anda berada di persentil berapa?"
+    "subtitle": "Lima pengukuran browser di perangkat ini"
   },
   "intro": {
     "title": "Tes Waktu Reaksi",
@@ -14,8 +14,7 @@
     "step1": "Baca 'Silakan tunggu...' di latar belakang merah",
     "step2": "Ketuk segera saat layar berubah hijau dan menampilkan 'Sekarang!'",
     "step3": "Waktu reaksi Anda akan diukur dalam milidetik",
-    "step4": "Setelah 5 pengukuran, periksa rata-rata dan nilai Anda",
-    "gradePreview": "Standar Nilai",
+    "step4": "Setelah 5 pengukuran, lihat rata-rata dan tiap ronde.",
     "startButton": "🎬 Mulai Tes"
   },
   "game": {
@@ -28,90 +27,14 @@
   "results": {
     "title": "Tes Selesai!",
     "averageTime": "Waktu Reaksi Rata-rata",
-    "topPercent": "Top {percent}",
     "detailedStats": "Catatan Pengukuran",
     "round": "Putaran",
     "shareButton": "📤 Bagikan Hasil",
     "shareTitle": "Tes Waktu Reaksi",
-    "shareText": "Waktu reaksi rata-rata saya adalah {avgTime}ms ({gradeName})! Berapa waktu Anda?",
+    "shareText": "Rata-rata lima pengukuran saya adalah {avgTime}ms. Perangkat dan kondisi memengaruhi nilai.",
     "copiedToClipboard": "Hasil disalin ke papan klip.",
     "retryButton": "🔄 Coba Lagi",
     "bestLabel": "Terbaik"
-  },
-  "grades": {
-    "superhuman": "Supermanusia",
-    "veryFast": "Sangat Cepat",
-    "fast": "Cepat",
-    "normal": "Normal",
-    "slow": "Lambat"
-  },
-  "premium": {
-    "analysisButton": "🧠 Analisis Tipe Reaksi Saraf AI",
-    "modalTitle": "Analisis Tipe Reaksi Saraf AI",
-    "closeButton": "Tutup",
-    "reactionType": "Tipe Reaksi",
-    "personalityTraits": "Sifat Kepribadian",
-    "suitableCareers": "Karir yang Cocok",
-    "improvement": "Saran Perbaikan",
-    "dataAnalysis": "Analisis Data",
-    "averageTime": "Waktu Reaksi Rata-rata",
-    "variance": "Varian",
-    "consistency": "Konsistensi",
-    "veryConsistent": "Sangat Konsisten",
-    "consistent": "Konsisten",
-    "somewhat": "Agak Konsisten",
-    "inconsistent": "Tidak Konsisten",
-    "improvementSuggestion": "Tidur yang cukup, istirahat, dan penghilangan stres melalui meditasi atau olahraga dapat membantu meningkatkan waktu reaksi.",
-    "analysis": {
-      "superhuman": {
-        "type": "Tipe Reaksi Supermanusia",
-        "description": "Kecepatan reaksi Anda jauh melebihi rata-rata. Ini menunjukkan kecepatan transmisi saraf yang luar biasa dan kemampuan pengambilan keputusan instan.",
-        "traits": "Konsentrasi ekstrem,Pengambilan keputusan cepat,Refleks sangat baik,Bakat olahraga/gaming",
-        "career": "Gamer profesional,Atlet,Pilot,Ahli bedah"
-      },
-      "veryFast": {
-        "type": "Tipe Reaksi Sangat Cepat",
-        "description": "Kecepatan reaksi Anda jauh lebih cepat dari rata-rata. Anda kemungkinan memiliki efisiensi saraf tinggi dan konsentrasi yang baik.",
-        "traits": "Konsentrasi tinggi,Kemampuan belajar cepat,Refleks baik,Adaptabilitas sangat baik",
-        "career": "Programmer,Desainer,Atlet,Militer"
-      },
-      "fast": {
-        "type": "Tipe Reaksi Cepat",
-        "description": "Kecepatan reaksi Anda di atas rata-rata. Ini menunjukkan sistem saraf yang sehat dan perhatian yang baik.",
-        "traits": "Perhatian baik,Kelincahan,Reaksi stabil,Kinerja konsisten",
-        "career": "Spesialis,Manajer,Profesional kesehatan,Teknisi"
-      },
-      "normal": {
-        "type": "Tipe Reaksi Normal",
-        "description": "Kecepatan reaksi Anda dalam rentang normal. Ini menunjukkan fungsi sistem saraf normal dan konsentrasi yang memadai.",
-        "traits": "Kinerja stabil,Konsentrasi memadai,Reaksi seimbang,Keandalan",
-        "career": "Adaptasi serbaguna,Manajemen/koordinasi,Pekerjaan kantor,Pendidik"
-      },
-      "slow": {
-        "type": "Tipe Reaksi Lambat",
-        "description": "Kecepatan reaksi Anda lebih lambat dari rata-rata. Ini mungkin disebabkan oleh kelelahan, stres, atau gangguan perhatian.",
-        "traits": "Penilaian hati-hati,Pemikiran mendalam,Kinerja andal,Pendekatan sistematis",
-        "career": "Analis,Peneliti,Ahli teori,Perencana",
-        "improvement": "Tidur dan istirahat yang cukup, serta penghilangan stres melalui meditasi atau olahraga dapat membantu meningkatkan kecepatan reaksi."
-      }
-    }
-  },
-  "recommendations": {
-    "title": "Coba Juga Ini",
-    "quizApp": "Kuis Pengetahuan",
-    "quizDesc": "100 pertanyaan pengetahuan umum!",
-    "dreamFortune": "Interpretasi Mimpi/Keberuntungan",
-    "dreamDesc": "Keberuntungan hari ini!",
-    "mbtiLove": "Kompatibilitas MBTI",
-    "mbtiDesc": "Apakah kita cocok?",
-    "emotionTemp": "Termometer Emosi",
-    "emotionDesc": "Emosi saya?",
-    "dday": "Penghitung D-Day",
-    "ddayDesc": "Hitung hari yang tersisa!",
-    "lottery": "Generator Nomor Lotere",
-    "lotteryDesc": "Nomor beruntung Anda!",
-    "whiteNoise": "Kebisingan Putih",
-    "whiteNoiseDesc": "Playlist tidur!"
   },
   "mode": {
     "classic": "Klasik",
@@ -127,19 +50,19 @@
     "consistency": "Konsistensi",
     "progressTitle": "Kemajuan Kesulitan"
   },
-  "ads": {
-    "banner": "Ruang Iklan",
-    "interstitial": "Iklan",
-    "closeButton": "Tutup"
-  },
   "result": {
-    "moreTests": "Jelajahi Tes Lainnya",
-    "percentileStat": "Hanya <strong>{percent}%</strong> peserta yang memiliki kecepatan reaksi seperti Anda"
+    "moreTests": "Jelajahi Tes Lainnya"
   },
   "related": {
     "iqTest": "Tes IQ",
     "brainType": "Tipe Otak",
     "typingSpeed": "Kecepatan Mengetik",
     "colorBlindness": "Buta Warna"
+  },
+  "trust": {
+    "title": "Tentang pengukuran ini",
+    "copy": "Aktivitas ini hanya menampilkan lima pengukuran browser. Layar, browser, perangkat input, beban latar, antisipasi, dan latihan dapat mengubah nilai. Ini bukan tes medis, persentil, skor kecerdasan, atau bukti kemampuan olahraga maupun gim.",
+    "privacy": "Waktu tiap ronde dan rata-rata tetap di perangkat ini dan tidak dikirim ke analitik.",
+    "result": "Bandingkan percobaan hanya pada perangkat dan kondisi yang sama. Hasil ini tidak membandingkan Anda dengan populasi."
   }
 }

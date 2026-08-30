@@ -10,8 +10,11 @@ class I18n {
     async init() {
         // localStorage에서 언어 설정 가져오기
         try {
+            const queryLang = new URLSearchParams(window.location.search || '').get('lang');
             const savedLang = localStorage.getItem('selectedLanguage');
-            if (savedLang && this.supportedLanguages.includes(savedLang)) {
+            if (queryLang && this.supportedLanguages.includes(queryLang)) {
+                this.currentLang = queryLang;
+            } else if (savedLang && this.supportedLanguages.includes(savedLang)) {
                 this.currentLang = savedLang;
             } else {
                 // 브라우저 언어 감지
@@ -25,6 +28,7 @@ class I18n {
         }
 
         await this.loadTranslations(this.currentLang);
+        document.documentElement.lang = this.currentLang;
         this.updateUI();
     }
 
@@ -91,6 +95,7 @@ class I18n {
             console.warn('Could not save language preference', e);
         }
         await this.loadTranslations(lang);
+        document.documentElement.lang = lang;
         this.updateUI();
 
         // GA4 언어 변경 추적
@@ -133,3 +138,4 @@ class I18n {
 
 // 전역 i18n 인스턴스
 const i18n = new I18n();
+window.i18n = i18n;
