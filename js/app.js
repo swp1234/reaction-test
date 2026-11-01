@@ -59,6 +59,7 @@ class ReactionTest {
                 await window.i18n?.setLanguage?.(option.dataset.lang);
                 this.languageMenu?.classList.add('hidden');
                 this.updateLanguageButton();
+                this.configureRelatedLinks();
             }),
         );
         document.addEventListener('click', (event) => {
@@ -89,6 +90,7 @@ class ReactionTest {
             console.warn('i18n init failed:', error.message);
         }
         this.updateLanguageButton();
+        this.configureRelatedLinks();
         const loader = document.getElementById('app-loader');
         if (loader) {
             loader.classList.add('hidden');
@@ -117,6 +119,34 @@ class ReactionTest {
         const language = window.i18n?.getCurrentLanguage?.() || 'ko';
         this.languageOptions.forEach((option) => {
             option.classList.toggle('active', option.dataset.lang === language);
+        });
+    }
+
+    configureRelatedLinks() {
+        let lang = document.documentElement.lang || window.i18n?.getCurrentLanguage?.() || 'ko';
+        const supported = ['ko', 'en', 'zh', 'hi', 'ru', 'ja', 'es', 'pt', 'id', 'tr', 'de', 'fr'];
+        if (!supported.includes(lang)) lang = 'ko';
+
+        document.querySelectorAll('.related-tests a.related-card, .related-games a').forEach((link) => {
+            try {
+                const u = new URL(link.getAttribute('href'), window.location.origin);
+                u.searchParams.set('lang', lang);
+                u.searchParams.set('source', 'reaction_test');
+                link.href = u.pathname + u.search;
+            } catch (_) {}
+
+            if (!link.dataset.trackedCta) {
+                link.dataset.trackedCta = 'true';
+                link.addEventListener('click', () => {
+                    const dest = link.getAttribute('href');
+                    this.track('content_cta_click', {
+                        cta_surface: 'reaction_test_related',
+                        destination: dest,
+                        source: 'reaction_test',
+                        lang: lang
+                    });
+                });
+            }
         });
     }
 
@@ -206,6 +236,7 @@ class ReactionTest {
             this.renderTimes();
             this.renderChallengeStats();
             this.showScreen('result');
+            this.configureRelatedLinks();
             localStorage.setItem('reaction-last-average', String(average));
             this.track('reaction_test_complete', {
                 content_type: 'browser_measurement',
