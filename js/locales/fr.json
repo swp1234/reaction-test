@@ -64,5 +64,9 @@
     "copy": "Cette activité affiche seulement cinq mesures du navigateur. Écran, navigateur, périphérique, charge, anticipation et pratique peuvent modifier les valeurs. Ce n’est ni un test médical, ni un percentile, ni un score d’intelligence, ni une preuve de capacité sportive ou de jeu.",
     "privacy": "Les temps et la moyenne restent sur cet appareil et ne sont pas envoyés aux analyses.",
     "result": "Comparez seulement des essais répétés sur le même appareil et dans les mêmes conditions. Le résultat ne vous compare pas à une population."
+  },
+  "head": {
+    "title": "Test de Vitesse de Réaction | DopaBrain",
+    "description": "Touchez quand l’écran change, cinq fois. Gratuit dans le navigateur, sans inscription."
   }
 }

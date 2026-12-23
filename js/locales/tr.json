@@ -64,5 +64,9 @@
     "copy": "Bu etkinlik yalnızca tarayıcıdaki beş ölçümü gösterir. Ekran, tarayıcı, giriş aygıtı, arka plan yükü, beklenti ve pratik değerleri değiştirebilir. Tıbbi test, yüzdelik, zekâ puanı veya spor/oyun yeteneği kanıtı değildir.",
     "privacy": "Tur süreleri ve ortalama bu cihazda kalır, analitiğe gönderilmez.",
     "result": "Tekrarları yalnızca aynı cihaz ve koşullarda karşılaştırın. Sonuç sizi bir nüfusla karşılaştırmaz."
+  },
+  "head": {
+    "title": "Tepki Hızı Testi | DopaBrain",
+    "description": "Ekran değişince dokun, beş kez. Tarayıcıda ücretsiz, kayıt gerekmez."
   }
 }

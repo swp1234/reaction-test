@@ -64,5 +64,9 @@
     "copy": "Diese Aktivität zeigt nur fünf Browser-Messungen. Bildschirm, Browser, Eingabegerät, Auslastung, Erwartung und Übung können die Werte verändern. Sie ist kein medizinischer Test, Perzentil, Intelligenzwert oder Nachweis sportlicher bzw. spielerischer Fähigkeiten.",
     "privacy": "Rundenzeiten und Mittelwert bleiben auf diesem Gerät und werden nicht an Analytics gesendet.",
     "result": "Vergleiche Wiederholungen nur auf demselben Gerät unter gleichen Bedingungen. Das Ergebnis vergleicht dich nicht mit einer Population."
+  },
+  "head": {
+    "title": "Reaktionsgeschwindigkeitstest | DopaBrain",
+    "description": "Tippe, wenn sich der Bildschirm ändert, fünfmal. Kostenlos im Browser, ohne Anmeldung."
   }
 }

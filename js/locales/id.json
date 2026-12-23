@@ -64,5 +64,9 @@
     "copy": "Aktivitas ini hanya menampilkan lima pengukuran browser. Layar, browser, perangkat input, beban latar, antisipasi, dan latihan dapat mengubah nilai. Ini bukan tes medis, persentil, skor kecerdasan, atau bukti kemampuan olahraga maupun gim.",
     "privacy": "Waktu tiap ronde dan rata-rata tetap di perangkat ini dan tidak dikirim ke analitik.",
     "result": "Bandingkan percobaan hanya pada perangkat dan kondisi yang sama. Hasil ini tidak membandingkan Anda dengan populasi."
+  },
+  "head": {
+    "title": "Tes Kecepatan Reaksi | DopaBrain",
+    "description": "Ketuk saat layar berubah, lima kali. Gratis di browser, tanpa mendaftar."
   }
 }

@@ -64,5 +64,9 @@
     "copy": "This activity reports only five browser measurements. Screen, browser, input device, background load, anticipation, and practice can change the values. It is not a medical test, percentile, intelligence score, or proof of athletic or gaming ability.",
     "privacy": "Round times and averages stay on this device and are not sent to analytics.",
     "result": "Compare repeated attempts only when you use the same device and conditions. This result does not compare you with a population."
+  },
+  "head": {
+    "title": "Reaction Time Test - Test Your Speed Free | DopaBrain",
+    "description": "Measure five simple visual response times in your browser. Results stay on this device and are not a diagnosis, percentile, or comparison with other people."
   }
 }
