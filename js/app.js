@@ -176,7 +176,10 @@ class ReactionTest {
             screen?.classList.toggle('active', key === name);
             screen?.classList.toggle('hidden', key !== name);
         }
-        if (name === 'result') document.querySelector('#result-screen h2')?.focus?.();
+        if (name === 'result') {
+            window.scrollTo(0, 0);
+            document.querySelector('#result-screen h2')?.focus?.({ preventScroll: true });
+        }
     }
 
     nextRound() {

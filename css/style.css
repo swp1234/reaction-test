@@ -93,7 +93,7 @@ input[type="text"], textarea {
 
 /* Theme Toggle Button */
 .theme-toggle {
-    position: fixed;
+    position: absolute;
     top: 20px;
     right: 76px;
     width: 44px;
@@ -1491,3 +1491,12 @@ select:focus-visible {
 [data-domain="brain"] body { background: var(--t-page) !important; background-color: var(--t-bg) !important; }
 [data-domain="brain"] .round-badge { color: #fff; background: rgba(0, 0, 0, .72); }
 [data-domain="brain"] .round-badge * { color: #fff !important; background: none !important; }
+
+/* One row of round controls in the top right corner; it scrolls away with the page. */
+.container { position: relative; }
+.theme-toggle, .sound-toggle, .language-selector { position: absolute; top: 12px; z-index: 1000; }
+.language-selector { right: 12px; }
+.theme-toggle { right: 64px; }
+.sound-toggle { right: 116px; }
+.lang-btn, .sound-toggle { width: 44px; height: 44px; min-width: 44px; padding: 0; border-radius: 50%; font-size: 20px; }
+.container > .app-header { padding-top: 60px; }
