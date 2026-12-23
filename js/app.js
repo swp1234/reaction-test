@@ -72,7 +72,7 @@ class ReactionTest {
     bindTheme() {
         const button = document.getElementById('theme-toggle');
         if (!button) return;
-        const saved = localStorage.getItem('theme') || 'dark';
+        const saved = localStorage.getItem('theme') || 'light';
         document.documentElement.dataset.theme = saved;
         button.textContent = saved === 'light' ? '🌙' : '☀️';
         button.addEventListener('click', () => {
@@ -214,9 +214,12 @@ class ReactionTest {
     handleResponse() {
         if (!this.isActive) {
             if (this.startTime !== null) return;
+            if (this.gameArea.classList.contains('early-tap')) return;
+            // An early tap has no time to record, so the same round starts again instead of being lost.
             clearTimeout(this.waitTimeout);
             this.gameArea.classList.add('early-tap');
             this.gameStatus.textContent = window.i18n?.t?.('game.tooEarly') || 'Too early';
+            this.currentRound -= 1;
             setTimeout(() => this.nextRound(), 800);
             return;
         }

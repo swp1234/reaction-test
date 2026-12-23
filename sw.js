@@ -1,5 +1,5 @@
 // 반응속도 테스트 - Service Worker
-const CACHE_NAME = 'reaction-test-v3';
+const CACHE_NAME = 'reaction-test-v4-brain-theme';
 const urlsToCache = [
     '/',
     '/index.html',
@@ -35,6 +35,7 @@ self.addEventListener('install', (event) => {
 
 // Fetch
 self.addEventListener('fetch', (event) => {
+    if (event.request.method !== 'GET' || !event.request.url.startsWith(self.location.origin)) return;
     event.respondWith(
         caches.match(event.request)
             .then((response) => {
