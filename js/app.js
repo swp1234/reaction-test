@@ -288,7 +288,7 @@ class ReactionTest {
         );
         const text = window.i18n?.t?.('results.shareText', { avgTime: average }) ||
             `My five-round browser measurement: ${average}ms`;
-        const url = location.origin + location.pathname;
+        const url = 'https://dopabrain.com/reaction-test/?lang=' + encodeURIComponent(window.i18n?.getCurrentLanguage?.() || 'en');
         if (navigator.share) {
             try {
                 await navigator.share({

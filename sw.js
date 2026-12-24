@@ -1,5 +1,5 @@
 // 반응속도 테스트 - Service Worker
-const CACHE_NAME = 'reaction-test-v11-save-share';
+const CACHE_NAME = 'reaction-test-v12-share-card';
 const urlsToCache = [
     '/',
     '/index.html',
