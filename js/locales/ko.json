@@ -31,7 +31,7 @@
     "round": "라운드",
     "shareButton": "📤 결과 공유하기",
     "shareTitle": "반응속도 테스트",
-    "shareText": "이 기기에서 5회 측정한 평균은 {avgTime}ms였습니다. 기기와 조건에 따라 값이 달라집니다.",
+    "shareText": "이 기기에서 {rounds}회 측정한 평균은 {avgTime}ms였습니다. 기기와 조건에 따라 값이 달라집니다.",
     "copiedToClipboard": "결과가 클립보드에 복사되었습니다.",
     "retryButton": "🔄 다시 도전하기",
     "bestLabel": "최고"

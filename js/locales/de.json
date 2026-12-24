@@ -31,7 +31,7 @@
     "round": "Runde",
     "shareButton": "📤 Ergebnisse teilen",
     "shareTitle": "Reaktionszeittest",
-    "shareText": "Mein Mittelwert aus fünf Messungen war {avgTime}ms. Gerät und Bedingungen beeinflussen den Wert.",
+    "shareText": "Mein Mittelwert aus {rounds} Messungen war {avgTime}ms. Gerät und Bedingungen beeinflussen den Wert.",
     "copiedToClipboard": "Ergebnis in die Zwischenablage kopiert.",
     "retryButton": "🔄 Erneut versuchen",
     "bestLabel": "Bester"

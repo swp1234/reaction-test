@@ -31,7 +31,7 @@
     "round": "Putaran",
     "shareButton": "📤 Bagikan Hasil",
     "shareTitle": "Tes Waktu Reaksi",
-    "shareText": "Rata-rata lima pengukuran saya adalah {avgTime}ms. Perangkat dan kondisi memengaruhi nilai.",
+    "shareText": "Rata-rata {rounds} pengukuran saya adalah {avgTime}ms. Perangkat dan kondisi memengaruhi nilai.",
     "copiedToClipboard": "Hasil disalin ke papan klip.",
     "retryButton": "🔄 Coba Lagi",
     "bestLabel": "Terbaik"

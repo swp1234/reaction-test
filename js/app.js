@@ -286,8 +286,8 @@ class ReactionTest {
         const average = Math.round(
             this.times.reduce((sum, value) => sum + value, 0) / this.times.length,
         );
-        const text = window.i18n?.t?.('results.shareText', { avgTime: average }) ||
-            `My five-round browser measurement: ${average}ms`;
+        const text = window.i18n?.t?.('results.shareText', { avgTime: average, rounds: this.times.length }) ||
+            `My average over ${this.times.length} rounds: ${average}ms`;
         const url = 'https://dopabrain.com/reaction-test/?lang=' + encodeURIComponent(window.i18n?.getCurrentLanguage?.() || 'en');
         if (navigator.share) {
             try {

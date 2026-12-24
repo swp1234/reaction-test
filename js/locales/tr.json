@@ -31,7 +31,7 @@
     "round": "Tur",
     "shareButton": "📤 Sonuçları Paylaş",
     "shareTitle": "Reaksiyon Zamanı Testi",
-    "shareText": "Beş ölçüm ortalamam {avgTime}ms idi. Cihaz ve koşullar değeri etkiler.",
+    "shareText": "{rounds} ölçümün ortalaması {avgTime}ms oldu. Cihaz ve koşullar değeri etkiler.",
     "copiedToClipboard": "Sonuç panoya kopyalandı.",
     "retryButton": "🔄 Tekrar Deneyin",
     "bestLabel": "En iyi"

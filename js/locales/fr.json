@@ -31,7 +31,7 @@
     "round": "Manche",
     "shareButton": "📤 Partager le Résultat",
     "shareTitle": "Test de Temps de Réaction",
-    "shareText": "Ma moyenne sur cinq mesures était de {avgTime}ms. L’appareil et les conditions influencent la valeur.",
+    "shareText": "Ma moyenne sur {rounds} mesures était de {avgTime}ms. L’appareil et les conditions influencent la valeur.",
     "copiedToClipboard": "Résultat copié dans le presse-papiers.",
     "retryButton": "🔄 Réessayer",
     "bestLabel": "Meilleur"

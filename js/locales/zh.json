@@ -31,7 +31,7 @@
     "round": "轮次",
     "shareButton": "📤 分享结果",
     "shareTitle": "反应速度测试",
-    "shareText": "我在本设备完成5次测量，平均为{avgTime}ms。设备和条件会影响数值。",
+    "shareText": "我在本设备完成{rounds}次测量，平均为{avgTime}ms。设备和条件会影响数值。",
     "copiedToClipboard": "结果已复制到剪贴板。",
     "retryButton": "🔄 重新尝试",
     "bestLabel": "最佳"

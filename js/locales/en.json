@@ -31,7 +31,7 @@
     "round": "Round",
     "shareButton": "📤 Share Results",
     "shareTitle": "Reaction Time Test",
-    "shareText": "My five-round browser measurement was {avgTime}ms. Device and conditions affect the value.",
+    "shareText": "My average over {rounds} rounds in the browser was {avgTime}ms. Device and conditions affect the value.",
     "copiedToClipboard": "Results copied to clipboard.",
     "retryButton": "🔄 Try Again",
     "bestLabel": "Best"

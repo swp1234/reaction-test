@@ -31,7 +31,7 @@
     "round": "ラウンド",
     "shareButton": "📤 結果をシェア",
     "shareTitle": "反応速度テスト",
-    "shareText": "この端末で5回測定した平均は{avgTime}msでした。端末と条件で値は変わります。",
+    "shareText": "この端末で{rounds}回測定した平均は{avgTime}msでした。端末と条件で値は変わります。",
     "copiedToClipboard": "結果がクリップボードにコピーされました。",
     "retryButton": "🔄 もう一度挑戦",
     "bestLabel": "ベスト"

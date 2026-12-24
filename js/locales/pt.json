@@ -31,7 +31,7 @@
     "round": "Rodada",
     "shareButton": "📤 Compartilhar Resultado",
     "shareTitle": "Teste de Tempo de Reação",
-    "shareText": "Minha média de cinco medições foi {avgTime}ms. O dispositivo e as condições afetam o valor.",
+    "shareText": "Minha média de {rounds} medições foi {avgTime}ms. O dispositivo e as condições afetam o valor.",
     "copiedToClipboard": "Resultado copiado para a área de transferência.",
     "retryButton": "🔄 Tentar Novamente",
     "bestLabel": "Melhor"
