@@ -288,20 +288,26 @@ class ReactionTest {
         );
         const text = window.i18n?.t?.('results.shareText', { avgTime: average }) ||
             `My five-round browser measurement: ${average}ms`;
-        try {
-            if (navigator.share) {
+        const url = location.origin + location.pathname;
+        if (navigator.share) {
+            try {
                 await navigator.share({
                     title: window.i18n?.t?.('results.shareTitle') || 'Reaction Time',
                     text,
-                    url: location.origin + location.pathname,
+                    url,
                 });
                 this.track('share', { method: 'web_share', content_type: 'reaction_test' });
-            } else {
-                await navigator.clipboard.writeText(text);
-                this.track('share', { method: 'clipboard', content_type: 'reaction_test' });
+                return;
+            } catch (error) {
+                if (error?.name === 'AbortError') return;
             }
-        } catch (error) {
-            // Cancelled and failed actions are not successful shares.
+        }
+        if (await SaveShare.copy(`${text}\n${url}`)) {
+            this.track('share', { method: 'clipboard', content_type: 'reaction_test' });
+            this.shareButton.textContent = window.i18n.t('results.copiedToClipboard');
+            setTimeout(() => {
+                this.shareButton.textContent = window.i18n.t('results.shareButton');
+            }, 2500);
         }
     }
 }
