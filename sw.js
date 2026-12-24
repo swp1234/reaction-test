@@ -1,5 +1,5 @@
 // 반응속도 테스트 - Service Worker
-const CACHE_NAME = 'reaction-test-v9-brain-theme';
+const CACHE_NAME = 'reaction-test-v10-start-first';
 const urlsToCache = [
     '/',
     '/index.html',

@@ -3,8 +3,8 @@ class I18n {
     constructor() {
         this.translations = {};
         this.supportedLanguages = ['ko', 'en', 'zh', 'hi', 'ru', 'ja', 'es', 'pt', 'id', 'tr', 'de', 'fr'];
-        this.currentLang = 'ko';
-        this.defaultLang = 'ko';
+        this.currentLang = 'en';
+        this.defaultLang = 'en';
     }
 
     async init() {

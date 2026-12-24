@@ -12,7 +12,7 @@
 
     <!-- AdSense Script (loaded once in head) -->
     <meta name="description" data-i18n="head.description" content="Measure five simple visual response times in your browser. Results stay on this device and are not a diagnosis, percentile, or comparison with other people.">
-    <meta name="dateModified" content="2026-08-30">
+    <meta name="dateModified" content="2026-12-25">
     <link rel="canonical" href="https://dopabrain.com/reaction-test/">
     <meta name="theme-color" content="#e74c3c">
     <link rel="stylesheet" href="css/style.css">
@@ -146,6 +146,21 @@
                     <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/brain/reaction-test.svg" alt="" width="240" height="180"></div>
                     <h2 data-i18n="intro.title">Reaction Time Test</h2>
                     <p class="intro-desc" data-i18n="intro.description">Tap as quickly as possible when the screen turns green!</p>
+                    <button class="btn btn-primary btn-large btn-cta-pulse" id="start-btn" data-i18n="intro.startButton">🎬 Start Test</button>
+
+
+                    <div class="mode-selector" id="mode-selector">
+                        <button class="mode-btn active" id="mode-classic" data-mode="classic">
+                            <span class="mode-icon">🎯</span>
+                            <span class="mode-name" data-i18n="mode.classic">Classic</span>
+                            <span class="mode-desc" data-i18n="mode.classicDesc">5 Rounds</span>
+                        </button>
+                        <button class="mode-btn" id="mode-challenge" data-mode="challenge">
+                            <span class="mode-icon">🔥</span>
+                            <span class="mode-name" data-i18n="mode.challenge">Challenge</span>
+                            <span class="mode-desc" data-i18n="mode.challengeDesc">20 Rounds</span>
+                        </button>
+                    </div>
 
                     <div class="how-to-play">
                         <h3 data-i18n="intro.howToPlay">How to Play</h3>
@@ -162,21 +177,6 @@
                         <p data-i18n="trust.copy">This activity reports only five browser measurements. Screen, browser, input device, background load, anticipation, and practice can change the values. It is not a medical test, percentile, intelligence score, or proof of athletic or gaming ability.</p>
                         <p data-i18n="trust.privacy">Round times and averages stay on this device and are not sent to analytics.</p>
                     </div>
-
-                    <div class="mode-selector" id="mode-selector">
-                        <button class="mode-btn active" id="mode-classic" data-mode="classic">
-                            <span class="mode-icon">🎯</span>
-                            <span class="mode-name" data-i18n="mode.classic">Classic</span>
-                            <span class="mode-desc" data-i18n="mode.classicDesc">5 Rounds</span>
-                        </button>
-                        <button class="mode-btn" id="mode-challenge" data-mode="challenge">
-                            <span class="mode-icon">🔥</span>
-                            <span class="mode-name" data-i18n="mode.challenge">Challenge</span>
-                            <span class="mode-desc" data-i18n="mode.challengeDesc">20 Rounds</span>
-                        </button>
-                    </div>
-
-                    <button class="btn btn-primary btn-large btn-cta-pulse" id="start-btn" data-i18n="intro.startButton">🎬 Start Test</button>
                 </div>
             </div>
 
