@@ -13,9 +13,9 @@
     "howToPlay": "Como Jogar",
     "step1": "Leia 'Por favor aguarde...' no fundo vermelho",
     "step2": "Toque imediatamente quando a tela ficar verde e mostrar 'Agora!'",
-    "step3": "Seu tempo de reação será medido em milissegundos",
+    "step3": "O tempo até o toque é medido em milésimos de segundo",
     "step4": "Após 5 medições, veja a média e cada rodada.",
-    "startButton": "🎬 Iniciar Teste"
+    "startButton": "Começar o teste"
   },
   "game": {
     "waiting": "Por favor aguarde...",
@@ -29,11 +29,11 @@
     "averageTime": "Tempo Médio de Reação",
     "detailedStats": "Registros de Medição",
     "round": "Rodada",
-    "shareButton": "📤 Compartilhar Resultado",
+    "shareButton": "Compartilhar Resultado",
     "shareTitle": "Teste de Tempo de Reação",
     "shareText": "Minha média de {rounds} medições foi {avgTime}ms. O dispositivo e as condições afetam o valor.",
     "copiedToClipboard": "Resultado copiado para a área de transferência.",
-    "retryButton": "🔄 Tentar Novamente",
+    "retryButton": "Tentar Novamente",
     "bestLabel": "Melhor"
   },
   "mode": {
@@ -61,12 +61,37 @@
   },
   "trust": {
     "title": "Sobre esta medição",
-    "copy": "Esta atividade mostra apenas cinco medições do navegador. Tela, navegador, dispositivo de entrada, carga, antecipação e prática podem alterar os valores. Não é teste médico, percentil, pontuação de inteligência nem prova de habilidade esportiva ou em jogos.",
+    "copy": "Esta atividade mostra tempos medidos no seu navegador. Tela, navegador, aparelho e prática mudam os valores. Não é um exame médico e não diz nada sobre inteligência ou capacidade esportiva.",
     "privacy": "Tempos e média ficam neste dispositivo e não são enviados à análise.",
     "result": "Compare tentativas apenas no mesmo dispositivo e nas mesmas condições. O resultado não compara você a uma população."
   },
   "head": {
     "title": "Teste de Velocidade de Reação | DopaBrain",
     "description": "Toque quando a tela mudar, cinco vezes. Grátis no navegador e sem cadastro."
+  },
+  "reading": {
+    "car": "Um carro a 100 km/h percorre {m} m nesse tempo.",
+    "readTitle": "Como ler suas rodadas",
+    "even": "Muito regular. São só {d} ms entre a rodada mais rápida e a mais lenta.",
+    "wide": "São {d} ms entre a rodada mais rápida e a mais lenta. Sua atenção pode ter oscilado durante a espera.",
+    "outlier": "Só a rodada {n} foi bem mais lenta. Sem ela, sua média é de {a} ms.",
+    "faster": "Perto do fim você ficou cerca de {d} ms mais rápido: o sinal já era familiar.",
+    "slower": "Perto do fim você ficou cerca de {d} ms mais lento. A espera pode ter cansado sua atenção.",
+    "steady": "No fim você foi quase tão rápido quanto no começo.",
+    "antic": "Rodadas abaixo de 0,1 segundo: {n}. Provavelmente você acertou o momento, sem chegar a ver o sinal.",
+    "early": "Toques antes do sinal: {n}. Essas rodadas foram medidas de novo.",
+    "prevFaster": "São {d} ms a menos que sua última média de {p} ms.",
+    "prevSlower": "São {d} ms a mais que sua última média de {p} ms.",
+    "prevSame": "É quase igual à sua última média de {p} ms.",
+    "refTitle": "O que a pesquisa encontrou?",
+    "ref": "Em um estudo de 2015, 1.469 pessoas de 18 a 65 anos tiveram média de 231 ms.",
+    "refNote": "O estudo usou sempre o mesmo equipamento. Cada celular e cada tela acrescenta um atraso, por isso aqui os tempos costumam ser maiores. Use como referência, não como classificação.",
+    "tipTitle": "Na próxima tentativa",
+    "tipOutlier": "Uma rodada lenta é comum. Olhe só para o centro da tela e meça de novo.",
+    "tipSlower": "Relaxe os ombros antes de começar e solte o ar uma vez entre as rodadas.",
+    "tipEarly": "Pense em tocar só depois de ver o verde e meça de novo.",
+    "tipEven": "Meça com a outra mão desta vez e compare as médias.",
+    "fastest": "Mais rápida",
+    "slowest": "Mais lenta"
   }
 }

@@ -42,7 +42,7 @@ class I18n {
 
     async loadTranslations(lang) {
         try {
-            const response = await fetch(`js/locales/${lang}.json?v=20261225c`);
+            const response = await fetch(`js/locales/${lang}.json?v=20261226`);
             if (!response.ok) {
                 console.warn(`Failed to load ${lang}.json, falling back to default`);
                 if (lang !== this.defaultLang) {

@@ -13,9 +13,9 @@
     "howToPlay": "Nasıl Oynanır",
     "step1": "Kırmızı arka planda 'Lütfen bekleyin...' yazısını okuyun",
     "step2": "Ekran yeşil olduğunda ve 'Şimdi!' gösterdiğinde hemen dokunun",
-    "step3": "Reaksiyon zamanınız milisaniye cinsinden ölçülecek",
+    "step3": "Parmağın dokunana kadar geçen süre saniyenin binde biriyle ölçülür",
     "step4": "5 ölçümden sonra ortalamayı ve turları inceleyin.",
-    "startButton": "🎬 Testi Başlat"
+    "startButton": "Teste başla"
   },
   "game": {
     "waiting": "Lütfen bekleyin...",
@@ -29,11 +29,11 @@
     "averageTime": "Ortalama Reaksiyon Zamanı",
     "detailedStats": "Ölçüm Kayıtları",
     "round": "Tur",
-    "shareButton": "📤 Sonuçları Paylaş",
+    "shareButton": "Sonuçları Paylaş",
     "shareTitle": "Reaksiyon Zamanı Testi",
     "shareText": "{rounds} ölçümün ortalaması {avgTime}ms oldu. Cihaz ve koşullar değeri etkiler.",
     "copiedToClipboard": "Sonuç panoya kopyalandı.",
-    "retryButton": "🔄 Tekrar Deneyin",
+    "retryButton": "Tekrar Deneyin",
     "bestLabel": "En iyi"
   },
   "mode": {
@@ -61,12 +61,37 @@
   },
   "trust": {
     "title": "Bu ölçüm hakkında",
-    "copy": "Bu etkinlik yalnızca tarayıcıdaki beş ölçümü gösterir. Ekran, tarayıcı, giriş aygıtı, arka plan yükü, beklenti ve pratik değerleri değiştirebilir. Tıbbi test, yüzdelik, zekâ puanı veya spor/oyun yeteneği kanıtı değildir.",
+    "copy": "Bu etkinlik tarayıcında ölçülen süreleri gösterir. Ekran, tarayıcı, cihaz ve alıştırma değerleri değiştirir. Tıbbi bir test değildir; zekâ ya da spor becerisi hakkında bir şey söylemez.",
     "privacy": "Tur süreleri ve ortalama bu cihazda kalır, analitiğe gönderilmez.",
     "result": "Tekrarları yalnızca aynı cihaz ve koşullarda karşılaştırın. Sonuç sizi bir nüfusla karşılaştırmaz."
   },
   "head": {
     "title": "Tepki Hızı Testi | DopaBrain",
     "description": "Ekran değişince dokun, beş kez. Tarayıcıda ücretsiz, kayıt gerekmez."
+  },
+  "reading": {
+    "car": "Saatte 100 km giden bir araba bu sürede {m} m yol alır.",
+    "readTitle": "Turlarını okumak",
+    "even": "Çok düzenli. En hızlı ve en yavaş turun arasında yalnızca {d} ms var.",
+    "wide": "En hızlı ve en yavaş turun arasında {d} ms var. Beklerken dikkatin gidip gelmiş olabilir.",
+    "outlier": "Yalnızca {n}. tur belirgin biçimde yavaştı. O olmadan ortalaman {a} ms.",
+    "faster": "Sona doğru yaklaşık {d} ms hızlandın; sinyale alıştın.",
+    "slower": "Sona doğru yaklaşık {d} ms yavaşladın. Beklemek dikkatini yormuş olabilir.",
+    "steady": "Sondaki hızın baştakiyle neredeyse aynı.",
+    "antic": "0,1 saniyenin altındaki turlar: {n}. Büyük olasılıkla sinyali görmedin, anı tutturdun.",
+    "early": "Sinyalden önceki dokunuşlar: {n}. O turlar yeniden ölçüldü.",
+    "prevFaster": "Son ortalaman olan {p} ms değerinden {d} ms daha hızlı.",
+    "prevSlower": "Son ortalaman olan {p} ms değerinden {d} ms daha yavaş.",
+    "prevSame": "Son ortalaman olan {p} ms ile neredeyse aynı.",
+    "refTitle": "Araştırma ne buldu?",
+    "ref": "2015 tarihli bir çalışmada 18-65 yaş arası 1.469 kişinin ortalaması 231 ms idi.",
+    "refNote": "Çalışmada hep aynı düzenek kullanıldı. Her telefon ve ekran kendi gecikmesini ekler, bu yüzden burada süreler genelde daha uzun çıkar. Bunu sıralama değil, referans say.",
+    "tipTitle": "Bir sonraki deneme için",
+    "tipOutlier": "Tek bir yavaş tur sık görülür. Yalnızca ekranın ortasına bak ve yeniden ölç.",
+    "tipSlower": "Başlamadan önce omuzlarını gevşet, turların arasında bir kez nefes ver.",
+    "tipEarly": "Yalnızca yeşili gördükten sonra dokunmayı düşün ve yeniden ölç.",
+    "tipEven": "Bu kez öbür elinle ölç ve ortalamaları karşılaştır.",
+    "fastest": "En hızlı",
+    "slowest": "En yavaş"
   }
 }

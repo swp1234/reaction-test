@@ -1500,3 +1500,20 @@ select:focus-visible {
 .sound-toggle { right: 116px; }
 .lang-btn, .sound-toggle { width: 44px; height: 44px; min-width: 44px; padding: 0; border-radius: 50%; font-size: 20px; }
 .container > .app-header { padding-top: 60px; }
+
+/* Result: one bar for each round and what the rounds show */
+.car-line, .previous-line { margin: 8px 0 0; font-size: 16px; line-height: 1.6; }
+.previous-line { font-weight: 700; }
+.previous-line:empty { display: none; }
+#time-list { display: grid; grid-template-columns: 1fr; gap: 8px; }
+.time-row { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; text-align: start; font-size: 15px; }
+.time-bar { height: 16px; border-radius: 4px; background: var(--t-raised); overflow: hidden; }
+.time-bar > span { display: block; height: 100%; border-radius: 4px; background: #0B57D0; }
+.time-mark { grid-column: 2 / -1; font-size: 13px; }
+.time-mark:empty { display: none; }
+.reading-box { margin: 16px 0; padding: 16px; border: 1px solid var(--t-line-strong); border-radius: 12px; background: var(--t-surface); color: var(--t-ink); text-align: start; }
+.reading-box h3 { margin: 0 0 8px; font-size: 18px; line-height: 1.4; }
+.reading-box p { margin: 0 0 8px; font-size: 16px; line-height: 1.65; }
+.reading-box div + h3 { margin-top: 16px; }
+.study-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--t-accent-ink); }
+.share-section #share-btn { width: 100%; }

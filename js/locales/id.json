@@ -13,9 +13,9 @@
     "howToPlay": "Cara Bermain",
     "step1": "Baca 'Silakan tunggu...' di latar belakang merah",
     "step2": "Ketuk segera saat layar berubah hijau dan menampilkan 'Sekarang!'",
-    "step3": "Waktu reaksi Anda akan diukur dalam milidetik",
+    "step3": "Waktu sampai jarimu menyentuh diukur dalam seperseribu detik",
     "step4": "Setelah 5 pengukuran, lihat rata-rata dan tiap ronde.",
-    "startButton": "🎬 Mulai Tes"
+    "startButton": "Mulai tes"
   },
   "game": {
     "waiting": "Silakan tunggu...",
@@ -29,11 +29,11 @@
     "averageTime": "Waktu Reaksi Rata-rata",
     "detailedStats": "Catatan Pengukuran",
     "round": "Putaran",
-    "shareButton": "📤 Bagikan Hasil",
+    "shareButton": "Bagikan Hasil",
     "shareTitle": "Tes Waktu Reaksi",
     "shareText": "Rata-rata {rounds} pengukuran saya adalah {avgTime}ms. Perangkat dan kondisi memengaruhi nilai.",
     "copiedToClipboard": "Hasil disalin ke papan klip.",
-    "retryButton": "🔄 Coba Lagi",
+    "retryButton": "Coba Lagi",
     "bestLabel": "Terbaik"
   },
   "mode": {
@@ -61,12 +61,37 @@
   },
   "trust": {
     "title": "Tentang pengukuran ini",
-    "copy": "Aktivitas ini hanya menampilkan lima pengukuran browser. Layar, browser, perangkat input, beban latar, antisipasi, dan latihan dapat mengubah nilai. Ini bukan tes medis, persentil, skor kecerdasan, atau bukti kemampuan olahraga maupun gim.",
+    "copy": "Aktivitas ini menampilkan waktu yang diukur di browser. Layar, browser, perangkat, dan latihan mengubah nilainya. Ini bukan tes medis dan tidak menunjukkan kecerdasan atau kemampuan olahraga.",
     "privacy": "Waktu tiap ronde dan rata-rata tetap di perangkat ini dan tidak dikirim ke analitik.",
     "result": "Bandingkan percobaan hanya pada perangkat dan kondisi yang sama. Hasil ini tidak membandingkan Anda dengan populasi."
   },
   "head": {
     "title": "Tes Kecepatan Reaksi | DopaBrain",
     "description": "Ketuk saat layar berubah, lima kali. Gratis di browser, tanpa mendaftar."
+  },
+  "reading": {
+    "car": "Mobil dengan kecepatan 100 km/jam menempuh {m} m dalam waktu itu.",
+    "readTitle": "Membaca ronde-rondemu",
+    "even": "Sangat stabil. Selisih ronde tercepat dan terlambat hanya {d} ms.",
+    "wide": "Ronde tercepat dan terlambat berselisih {d} ms. Mungkin fokusmu naik turun saat menunggu.",
+    "outlier": "Hanya ronde {n} yang jauh lebih lambat. Tanpa ronde itu, rata-ratamu {a} ms.",
+    "faster": "Menjelang akhir kamu sekitar {d} ms lebih cepat karena sudah terbiasa dengan sinyalnya.",
+    "slower": "Menjelang akhir kamu sekitar {d} ms lebih lambat. Mungkin menunggu membuat fokusmu lelah.",
+    "steady": "Kecepatanmu di akhir hampir sama dengan di awal.",
+    "antic": "Ronde di bawah 0,1 detik: {n}. Kemungkinan besar kamu menebak waktunya, bukan melihat sinyalnya.",
+    "early": "Ketukan sebelum sinyal: {n}. Ronde itu diukur ulang.",
+    "prevFaster": "Ini {d} ms lebih cepat dari rata-rata terakhirmu, {p} ms.",
+    "prevSlower": "Ini {d} ms lebih lambat dari rata-rata terakhirmu, {p} ms.",
+    "prevSame": "Hampir sama dengan rata-rata terakhirmu, {p} ms.",
+    "refTitle": "Apa hasil penelitian?",
+    "ref": "Dalam penelitian tahun 2015, rata-rata 1.469 orang berusia 18 sampai 65 tahun adalah 231 ms.",
+    "refNote": "Penelitian itu memakai alat yang sama. Setiap ponsel dan layar menambah jeda sendiri, jadi waktu di sini biasanya lebih lama. Anggap sebagai acuan, bukan peringkat.",
+    "tipTitle": "Untuk percobaan berikutnya",
+    "tipOutlier": "Satu ronde lambat itu biasa. Lihat hanya bagian tengah layar, lalu ukur lagi.",
+    "tipSlower": "Lemaskan bahu sebelum mulai dan embuskan napas sekali di antara ronde.",
+    "tipEarly": "Niatkan mengetuk hanya setelah melihat hijau, lalu ukur lagi.",
+    "tipEven": "Kali ini ukur dengan tangan satunya dan bandingkan rata-ratanya.",
+    "fastest": "Tercepat",
+    "slowest": "Terlambat"
   }
 }

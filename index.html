@@ -12,10 +12,10 @@
 
     <!-- AdSense Script (loaded once in head) -->
     <meta name="description" data-i18n="head.description" content="Measure five simple visual response times in your browser. Results stay on this device and are not a diagnosis, percentile, or comparison with other people.">
-    <meta name="dateModified" content="2026-12-25">
+    <meta name="dateModified" content="2026-12-26">
     <link rel="canonical" href="https://dopabrain.com/reaction-test/">
     <meta name="theme-color" content="#e74c3c">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=20261226">
     <link rel="manifest" href="manifest.json">
     <link rel="icon" href="icon-192.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="icon-192.svg">
@@ -135,7 +135,6 @@
         <!-- 앱 헤더 -->
         <header class="app-header">
             <h1 data-i18n="header.title"><span aria-label="Lightning icon">⚡</span> <span data-i18n="header.name">Reaction Time Test</span></h1>
-            <p class="subtitle" data-i18n="header.subtitle">Five browser measurements on this device</p>
         </header>
 
         <!-- 메인 콘텐츠 -->
@@ -144,9 +143,8 @@
             <div id="intro-screen" class="screen active">
                 <div class="intro-content">
                     <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/brain/reaction-test.svg" alt="" width="240" height="180"></div>
-                    <h2 data-i18n="intro.title">Reaction Time Test</h2>
                     <p class="intro-desc" data-i18n="intro.description">Tap as quickly as possible when the screen turns green!</p>
-                    <button class="btn btn-primary btn-large btn-cta-pulse" id="start-btn" data-i18n="intro.startButton">🎬 Start Test</button>
+                    <button class="btn btn-primary btn-large btn-cta-pulse" id="start-btn" data-i18n="intro.startButton">Start the test</button>
 
 
                     <div class="mode-selector" id="mode-selector">
@@ -167,14 +165,14 @@
                         <ol class="steps">
                             <li data-i18n="intro.step1">Wait for the red background that says 'Wait...'</li>
                             <li data-i18n="intro.step2">Tap immediately when the screen turns green and shows 'Go!'</li>
-                            <li data-i18n="intro.step3">Your reaction time will be measured in milliseconds</li>
+                            <li data-i18n="intro.step3">The time until your finger touches is measured in thousandths of a second</li>
                             <li data-i18n="intro.step4">After 5 measurements, review the average and each round.</li>
                         </ol>
                     </div>
 
                     <div class="trust-boundary" data-reaction-trust>
                         <h3 data-i18n="trust.title">About this measurement</h3>
-                        <p data-i18n="trust.copy">This activity reports only five browser measurements. Screen, browser, input device, background load, anticipation, and practice can change the values. It is not a medical test, percentile, intelligence score, or proof of athletic or gaming ability.</p>
+                        <p data-i18n="trust.copy">This activity shows times measured in your browser. Screen, browser, input device and practice change them. It is not a medical test and says nothing about intelligence or athletic skill.</p>
                         <p data-i18n="trust.privacy">Round times and averages stay on this device and are not sent to analytics.</p>
                     </div>
                 </div>
@@ -197,8 +195,7 @@
             <!-- 결과 화면 -->
             <div id="result-screen" class="screen hidden">
                 <div class="result-content">
-                    <div class="result-icon" id="result-icon">⚡</div>
-                    <h2 data-i18n="results.title">Test Complete!</h2>
+                    <h2 tabindex="-1" data-i18n="results.title">Test Complete!</h2>
 
                     <div class="result-card">
                         <div class="reaction-time-display">
@@ -206,9 +203,9 @@
                             <span class="value" id="avg-time">0</span>
                             <span class="unit">ms</span>
                         </div>
+                        <p class="car-line" id="car-line"></p>
+                        <p class="previous-line" id="previous-line"></p>
                     </div>
-
-                    <p class="result-boundary" data-i18n="trust.result">Compare repeated attempts only when you use the same device and conditions. This result does not compare you with a population.</p>
 
                     <div class="detailed-stats">
                         <h3 data-i18n="results.detailedStats">Measurement Records</h3>
@@ -216,6 +213,19 @@
                             <!-- 5개의 시간 데이터가 여기 들어갑니다 -->
                         </div>
                     </div>
+
+                    <section class="reading-box" data-answer-reading>
+                        <h3 data-i18n="reading.readTitle">Reading your rounds</h3>
+                        <div id="reading-lines"></div>
+                        <h3 data-i18n="reading.tipTitle">For your next try</h3>
+                        <p id="reading-tip"></p>
+                    </section>
+
+                    <section class="reading-box">
+                        <h3 data-i18n="reading.refTitle">What did research find?</h3>
+                        <p><span data-i18n="reading.ref">In a 2015 study, 1,469 people aged 18 to 65 averaged 231 ms.</span> <a class="study-link" href="https://doi.org/10.3389/fnhum.2015.00131" target="_blank" rel="noopener">Woods et al., 2015</a></p>
+                        <p data-i18n="reading.refNote">The study used one fixed setup. Every phone and screen adds its own delay, so times here tend to be longer. Take it as a reference, not a ranking.</p>
+                    </section>
 
                     <div class="challenge-stats hidden" id="challenge-stats">
                         <h3 data-i18n="challenge.progressTitle">Difficulty Progress</h3>
@@ -237,10 +247,10 @@
 
                     <!-- 공유 버튼 -->
                     <div class="share-section">
-                        <button class="btn btn-secondary" id="share-btn" data-i18n="results.shareButton">📤 Share Results</button>
+                        <button class="btn btn-secondary" id="share-btn" data-i18n="results.shareButton">Share Results</button>
                     </div>
 
-                    <button class="btn btn-primary" id="retry-btn" data-i18n="results.retryButton">🔄 Try Again</button>
+                    <button class="btn btn-primary" id="retry-btn" data-i18n="results.retryButton">Try Again</button>
 
                     <div class="related-tests">
                         <h3 data-i18n="result.moreTests">Explore More Tests</h3>
@@ -280,12 +290,12 @@
     </div>
 
     <script src="js/sound-engine.js" defer></script>
-    <script src="js/i18n.js?v=20261225c" defer></script>
+    <script src="js/i18n.js?v=20261226" defer></script>
     <script src="/portal/js/haptic.js" defer></script>
     <script src="/portal/js/daily-streak.js" defer></script>
     <script src="/portal/js/achievements.js" defer></script>
     <script src="/portal/js/save-share.js?v=3" defer></script>
-    <script src="js/app.js?v=20261225c" defer></script>
+    <script src="js/app.js?v=20261226" defer></script>
     <script src="/portal/js/cross-promo.js" defer></script>
 <script>
 if ('serviceWorker' in navigator) {

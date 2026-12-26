@@ -13,9 +13,9 @@
     "howToPlay": "How to Play",
     "step1": "Wait for the red background that says 'Wait...'",
     "step2": "Tap immediately when the screen turns green and shows 'Go!'",
-    "step3": "Your reaction time will be measured in milliseconds",
+    "step3": "The time until your finger touches is measured in thousandths of a second",
     "step4": "After 5 measurements, review the average and each round.",
-    "startButton": "🎬 Start Test"
+    "startButton": "Start the test"
   },
   "game": {
     "waiting": "Wait...",
@@ -29,11 +29,11 @@
     "averageTime": "Average Reaction Time",
     "detailedStats": "Measurement Records",
     "round": "Round",
-    "shareButton": "📤 Share Results",
+    "shareButton": "Share Results",
     "shareTitle": "Reaction Time Test",
     "shareText": "My average over {rounds} rounds in the browser was {avgTime}ms. Device and conditions affect the value.",
     "copiedToClipboard": "Results copied to clipboard.",
-    "retryButton": "🔄 Try Again",
+    "retryButton": "Try Again",
     "bestLabel": "Best"
   },
   "mode": {
@@ -61,12 +61,37 @@
   },
   "trust": {
     "title": "About this measurement",
-    "copy": "This activity reports only five browser measurements. Screen, browser, input device, background load, anticipation, and practice can change the values. It is not a medical test, percentile, intelligence score, or proof of athletic or gaming ability.",
+    "copy": "This activity shows times measured in your browser. Screen, browser, input device and practice change them. It is not a medical test and says nothing about intelligence or athletic skill.",
     "privacy": "Round times and averages stay on this device and are not sent to analytics.",
     "result": "Compare repeated attempts only when you use the same device and conditions. This result does not compare you with a population."
   },
   "head": {
     "title": "Reaction Time Test - Test Your Speed Free | DopaBrain",
     "description": "Measure five simple visual response times in your browser. Results stay on this device and are not a diagnosis, percentile, or comparison with other people."
+  },
+  "reading": {
+    "car": "A car at 100 km/h covers {m} m in that time.",
+    "readTitle": "Reading your rounds",
+    "even": "Very even. Only {d} ms lie between your fastest and slowest round.",
+    "wide": "Your fastest and slowest rounds are {d} ms apart. Your focus may have come and gone while you waited.",
+    "outlier": "Only round {n} was unusually slow. Without it, your average is {a} ms.",
+    "faster": "You got about {d} ms faster toward the end, as the signal became familiar.",
+    "slower": "You got about {d} ms slower toward the end. Waiting may have worn your focus down.",
+    "steady": "You were about as fast at the end as at the start.",
+    "antic": "Rounds under 0.1 seconds: {n}. Those were probably a guess at the moment, not a response to the signal.",
+    "early": "Taps before the signal: {n}. Those rounds were measured again.",
+    "prevFaster": "That is {d} ms faster than your last average of {p} ms.",
+    "prevSlower": "That is {d} ms slower than your last average of {p} ms.",
+    "prevSame": "That is almost the same as your last average of {p} ms.",
+    "refTitle": "What did research find?",
+    "ref": "In a 2015 study, 1,469 people aged 18 to 65 averaged 231 ms.",
+    "refNote": "The study used one fixed setup. Every phone and screen adds its own delay, so times here tend to be longer. Take it as a reference, not a ranking.",
+    "tipTitle": "For your next try",
+    "tipOutlier": "One slow round is common. Look only at the center of the screen and measure again.",
+    "tipSlower": "Relax your shoulders before you start and breathe out once between rounds.",
+    "tipEarly": "Tell yourself to tap only after you see green, then measure again.",
+    "tipEven": "Measure with your other hand this time and compare the averages.",
+    "fastest": "Fastest",
+    "slowest": "Slowest"
   }
 }

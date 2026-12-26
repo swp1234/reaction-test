@@ -13,9 +13,9 @@
     "howToPlay": "Comment Jouer",
     "step1": "Lisez 'Veuillez patienter...' sur le fond rouge",
     "step2": "Appuyez immédiatement quand l'écran devient vert et affiche 'Maintenant!'",
-    "step3": "Votre temps de réaction sera mesuré en millisecondes",
+    "step3": "Le temps jusqu’au contact est mesuré en millièmes de seconde",
     "step4": "Après 5 mesures, consultez la moyenne et chaque essai.",
-    "startButton": "🎬 Démarrer le Test"
+    "startButton": "Commencer le test"
   },
   "game": {
     "waiting": "Veuillez patienter...",
@@ -27,13 +27,13 @@
   "results": {
     "title": "Test Terminé!",
     "averageTime": "Temps de Réaction Moyen",
-    "detailedStats": "Dossiers de Mesure",
+    "detailedStats": "Vos mesures",
     "round": "Manche",
-    "shareButton": "📤 Partager le Résultat",
+    "shareButton": "Partager le Résultat",
     "shareTitle": "Test de Temps de Réaction",
     "shareText": "Ma moyenne sur {rounds} mesures était de {avgTime}ms. L’appareil et les conditions influencent la valeur.",
     "copiedToClipboard": "Résultat copié dans le presse-papiers.",
-    "retryButton": "🔄 Réessayer",
+    "retryButton": "Réessayer",
     "bestLabel": "Meilleur"
   },
   "mode": {
@@ -61,12 +61,37 @@
   },
   "trust": {
     "title": "À propos de cette mesure",
-    "copy": "Cette activité affiche seulement cinq mesures du navigateur. Écran, navigateur, périphérique, charge, anticipation et pratique peuvent modifier les valeurs. Ce n’est ni un test médical, ni un percentile, ni un score d’intelligence, ni une preuve de capacité sportive ou de jeu.",
+    "copy": "Cette activité affiche des temps mesurés dans votre navigateur. L’écran, le navigateur, l’appareil et l’entraînement les font varier. Ce n’est pas un test médical et cela ne dit rien de l’intelligence ni des capacités sportives.",
     "privacy": "Les temps et la moyenne restent sur cet appareil et ne sont pas envoyés aux analyses.",
     "result": "Comparez seulement des essais répétés sur le même appareil et dans les mêmes conditions. Le résultat ne vous compare pas à une population."
   },
   "head": {
     "title": "Test de Vitesse de Réaction | DopaBrain",
     "description": "Touchez quand l’écran change, cinq fois. Gratuit dans le navigateur, sans inscription."
+  },
+  "reading": {
+    "car": "Une voiture à 100 km/h parcourt {m} m pendant ce temps.",
+    "readTitle": "Lire vos manches",
+    "even": "Très régulier. Il n’y a que {d} ms entre votre manche la plus rapide et la plus lente.",
+    "wide": "Il y a {d} ms entre votre manche la plus rapide et la plus lente. Votre attention a peut-être varié pendant l’attente.",
+    "outlier": "Seule la manche {n} a été nettement plus lente. Sans elle, votre moyenne est de {a} ms.",
+    "faster": "Vers la fin, vous avez gagné environ {d} ms : le signal vous était devenu familier.",
+    "slower": "Vers la fin, vous avez perdu environ {d} ms. L’attente a peut-être fatigué votre attention.",
+    "steady": "Votre vitesse à la fin est presque la même qu’au début.",
+    "antic": "Manches sous 0,1 seconde : {n}. Vous avez sans doute deviné le moment, sans réagir au signal.",
+    "early": "Appuis avant le signal : {n}. Ces manches ont été mesurées de nouveau.",
+    "prevFaster": "C’est {d} ms de moins que votre dernière moyenne de {p} ms.",
+    "prevSlower": "C’est {d} ms de plus que votre dernière moyenne de {p} ms.",
+    "prevSame": "C’est presque pareil que votre dernière moyenne de {p} ms.",
+    "refTitle": "Que dit la recherche ?",
+    "ref": "Dans une étude de 2015, 1 469 personnes de 18 à 65 ans avaient une moyenne de 231 ms.",
+    "refNote": "L’étude utilisait toujours le même matériel. Chaque téléphone et chaque écran ajoute son propre délai, donc les temps sont souvent plus longs ici. C’est un repère, pas un classement.",
+    "tipTitle": "Pour le prochain essai",
+    "tipOutlier": "Une manche lente, c’est courant. Regardez seulement le centre de l’écran et mesurez de nouveau.",
+    "tipSlower": "Relâchez les épaules avant de commencer et soufflez une fois entre les manches.",
+    "tipEarly": "Dites-vous d’appuyer seulement après avoir vu le vert, puis mesurez de nouveau.",
+    "tipEven": "Essayez avec l’autre main et comparez les moyennes.",
+    "fastest": "La plus rapide",
+    "slowest": "La plus lente"
   }
 }

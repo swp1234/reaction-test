@@ -13,9 +13,9 @@
     "howToPlay": "Spielanleitung",
     "step1": "Lesen Sie 'Bitte warten...' auf dem roten Hintergrund",
     "step2": "Tippen Sie sofort, wenn der Bildschirm grün wird und 'Jetzt!' anzeigt",
-    "step3": "Ihre Reaktionszeit wird in Millisekunden gemessen",
+    "step3": "Gemessen wird die Zeit bis zur Berührung in Tausendstelsekunden",
     "step4": "Nach 5 Messungen siehst du Mittelwert und Einzelrunden.",
-    "startButton": "🎬 Test starten"
+    "startButton": "Test starten"
   },
   "game": {
     "waiting": "Bitte warten...",
@@ -29,11 +29,11 @@
     "averageTime": "Durchschnittliche Reaktionszeit",
     "detailedStats": "Messdatensätze",
     "round": "Runde",
-    "shareButton": "📤 Ergebnisse teilen",
+    "shareButton": "Ergebnisse teilen",
     "shareTitle": "Reaktionszeittest",
     "shareText": "Mein Mittelwert aus {rounds} Messungen war {avgTime}ms. Gerät und Bedingungen beeinflussen den Wert.",
     "copiedToClipboard": "Ergebnis in die Zwischenablage kopiert.",
-    "retryButton": "🔄 Erneut versuchen",
+    "retryButton": "Erneut versuchen",
     "bestLabel": "Bester"
   },
   "mode": {
@@ -61,12 +61,37 @@
   },
   "trust": {
     "title": "Über diese Messung",
-    "copy": "Diese Aktivität zeigt nur fünf Browser-Messungen. Bildschirm, Browser, Eingabegerät, Auslastung, Erwartung und Übung können die Werte verändern. Sie ist kein medizinischer Test, Perzentil, Intelligenzwert oder Nachweis sportlicher bzw. spielerischer Fähigkeiten.",
+    "copy": "Hier siehst du Zeiten, die in deinem Browser gemessen wurden. Bildschirm, Browser, Gerät und Übung verändern sie. Das ist kein medizinischer Test und sagt nichts über Intelligenz oder Sportlichkeit.",
     "privacy": "Rundenzeiten und Mittelwert bleiben auf diesem Gerät und werden nicht an Analytics gesendet.",
     "result": "Vergleiche Wiederholungen nur auf demselben Gerät unter gleichen Bedingungen. Das Ergebnis vergleicht dich nicht mit einer Population."
   },
   "head": {
     "title": "Reaktionsgeschwindigkeitstest | DopaBrain",
     "description": "Tippe, wenn sich der Bildschirm ändert, fünfmal. Kostenlos im Browser, ohne Anmeldung."
+  },
+  "reading": {
+    "car": "Ein Auto mit 100 km/h fährt in dieser Zeit {m} m.",
+    "readTitle": "Deine Runden gelesen",
+    "even": "Sehr gleichmäßig. Zwischen deiner schnellsten und langsamsten Runde liegen nur {d} ms.",
+    "wide": "Zwischen deiner schnellsten und langsamsten Runde liegen {d} ms. Vielleicht schwankte deine Aufmerksamkeit beim Warten.",
+    "outlier": "Nur Runde {n} war auffällig langsam. Ohne sie liegt dein Schnitt bei {a} ms.",
+    "faster": "Gegen Ende warst du etwa {d} ms schneller, das Signal war dir vertraut.",
+    "slower": "Gegen Ende warst du etwa {d} ms langsamer. Vielleicht hat das Warten deine Aufmerksamkeit ermüdet.",
+    "steady": "Am Ende warst du fast so schnell wie am Anfang.",
+    "antic": "Runden unter 0,1 Sekunden: {n}. Wahrscheinlich hast du den Moment erraten und nicht auf das Signal reagiert.",
+    "early": "Zu frühe Berührungen: {n}. Diese Runden wurden neu gemessen.",
+    "prevFaster": "Das sind {d} ms weniger als dein letzter Schnitt von {p} ms.",
+    "prevSlower": "Das sind {d} ms mehr als dein letzter Schnitt von {p} ms.",
+    "prevSame": "Das ist fast gleich wie dein letzter Schnitt von {p} ms.",
+    "refTitle": "Was fand die Forschung?",
+    "ref": "In einer Studie von 2015 lag der Schnitt von 1.469 Menschen zwischen 18 und 65 Jahren bei 231 ms.",
+    "refNote": "Dort wurde immer mit demselben Aufbau gemessen. Jedes Handy und jeder Bildschirm fügt eine eigene Verzögerung hinzu, daher sind die Zeiten hier meist länger. Nimm es als Anhaltspunkt, nicht als Rangliste.",
+    "tipTitle": "Für den nächsten Versuch",
+    "tipOutlier": "Eine langsame Runde ist normal. Schau nur auf die Mitte des Bildschirms und miss noch einmal.",
+    "tipSlower": "Lockere vor dem Start die Schultern und atme zwischen den Runden einmal aus.",
+    "tipEarly": "Nimm dir vor, erst nach dem Grün zu tippen, und miss noch einmal.",
+    "tipEven": "Miss diesmal mit der anderen Hand und vergleiche die Schnitte.",
+    "fastest": "Schnellste",
+    "slowest": "Langsamste"
   }
 }

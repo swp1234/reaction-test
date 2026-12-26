@@ -45,7 +45,12 @@ class ReactionTest {
         this.shareButton?.addEventListener('click', () => this.shareResult());
         this.classicButton?.addEventListener('click', () => this.setMode('classic'));
         this.challengeButton?.addEventListener('click', () => this.setMode('challenge'));
-        this.gameArea?.addEventListener('click', () => this.handleResponse());
+        // The finger touching the screen counts. A click only comes when it is lifted again, which adds the length of the press.
+        this.gameArea?.addEventListener('pointerdown', () => this.handleResponse());
+        // Screen readers press without a pointer: those clicks have detail 0.
+        this.gameArea?.addEventListener('click', (event) => {
+            if (event.detail === 0) this.handleResponse();
+        });
         this.gameArea?.addEventListener('keydown', (event) => {
             if (event.key !== ' ' && event.key !== 'Enter') return;
             event.preventDefault();
@@ -60,6 +65,7 @@ class ReactionTest {
                 this.languageMenu?.classList.add('hidden');
                 this.updateLanguageButton();
                 this.configureRelatedLinks();
+                if (!this.resultScreen.classList.contains('hidden')) this.renderResult();
             }),
         );
         document.addEventListener('click', (event) => {
@@ -160,6 +166,7 @@ class ReactionTest {
     startTest(surface = 'intro_primary') {
         clearTimeout(this.waitTimeout);
         this.times = [];
+        this.earlyTaps = 0;
         this.currentRound = 0;
         this.totalRoundsElement.textContent = this.totalRounds;
         this.showScreen('game');
@@ -210,17 +217,21 @@ class ReactionTest {
     showSignal() {
         this.gameArea.classList.add('ready');
         this.gameStatus.textContent = window.i18n?.t?.('game.go') || 'Tap!';
-        this.startTime = performance.now();
-        this.isActive = true;
+        // Start counting with the frame that shows the green, not before it.
+        requestAnimationFrame(() => {
+            this.startTime = performance.now();
+            this.isActive = true;
+        });
     }
 
     handleResponse() {
         if (!this.isActive) {
             if (this.startTime !== null) return;
-            if (this.gameArea.classList.contains('early-tap')) return;
+            if (this.gameArea.classList.contains('early-tap') || this.gameArea.classList.contains('ready')) return;
             // An early tap has no time to record, so the same round starts again instead of being lost.
             clearTimeout(this.waitTimeout);
             this.gameArea.classList.add('early-tap');
+            this.earlyTaps += 1;
             this.gameStatus.textContent = window.i18n?.t?.('game.tooEarly') || 'Too early';
             this.currentRound -= 1;
             setTimeout(() => this.nextRound(), 800);
@@ -235,15 +246,18 @@ class ReactionTest {
 
     finishTest() {
         const show = () => {
-            const average = Math.round(
-                this.times.reduce((sum, value) => sum + value, 0) / this.times.length,
-            );
-            this.averageTime.textContent = average;
-            this.renderTimes();
-            this.renderChallengeStats();
+            // Averages saved before 2026-12-26 were timed at the end of the press, so they are not compared with new ones.
+            const key = `reaction-touch-average-${this.gameMode}`;
+            try {
+                this.previous = Number(localStorage.getItem(key)) || 0;
+                localStorage.setItem(key, String(this.average(this.times)));
+                localStorage.removeItem('reaction-last-average');
+            } catch (_) {
+                this.previous = 0;
+            }
+            this.renderResult();
             this.showScreen('result');
             this.configureRelatedLinks();
-            localStorage.setItem('reaction-last-average', String(average));
             this.track('reaction_test_complete', {
                 content_type: 'browser_measurement',
             });
@@ -252,12 +266,66 @@ class ReactionTest {
         else show();
     }
 
+    average(values) {
+        return Math.round(values.reduce((sum, value) => sum + value, 0) / values.length);
+    }
+
+    renderResult() {
+        const average = this.average(this.times);
+        const t = (key, values = {}) => Object.entries(values).reduce(
+            (text, [name, value]) => text.replace(`{${name}}`, value),
+            window.i18n.t(`reading.${key}`),
+        );
+        this.averageTime.textContent = average;
+        // 100 km/h is 1 / 36 of a meter per millisecond.
+        document.getElementById('car-line').textContent = t('car', {
+            m: (average / 36).toLocaleString(document.documentElement.lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 }),
+        });
+        const change = this.previous - average;
+        document.getElementById('previous-line').textContent = !this.previous ? ''
+            : t(Math.abs(change) < 5 ? 'prevSame' : change > 0 ? 'prevFaster' : 'prevSlower', { p: this.previous, d: Math.abs(change) });
+        this.renderTimes();
+        this.renderChallengeStats();
+
+        const { lines, tip } = this.readTimes(t);
+        document.getElementById('reading-lines').replaceChildren(...lines.map((line) => {
+            const node = document.createElement('p');
+            node.textContent = line;
+            return node;
+        }));
+        document.getElementById('reading-tip').textContent = tip;
+    }
+
+    readTimes(t) {
+        const sorted = [...this.times].sort((a, b) => a - b);
+        const median = sorted[Math.floor(sorted.length / 2)];
+        const slowest = sorted[sorted.length - 1];
+        const outlier = slowest > median * 1.4 && slowest - median > 80 && sorted[sorted.length - 2] <= median * 1.4;
+        const kept = outlier ? this.times.filter((_, index) => index !== this.times.indexOf(slowest)) : this.times;
+        const spread = Math.max(...kept) - Math.min(...kept);
+        const half = Math.floor(kept.length / 2);
+        const change = this.average(kept.slice(0, half)) - this.average(kept.slice(-half));
+        const guesses = this.times.filter((time) => time < 100).length;
+        const lines = [];
+        if (outlier) lines.push(t('outlier', { n: this.times.indexOf(slowest) + 1, a: this.average(kept) }));
+        else lines.push(t(spread <= 70 ? 'even' : 'wide', { d: spread }));
+        lines.push(t(change >= 20 ? 'faster' : change <= -20 ? 'slower' : 'steady', { d: Math.abs(change) }));
+        if (guesses) lines.push(t('antic', { n: guesses }));
+        if (this.earlyTaps) lines.push(t('early', { n: this.earlyTaps }));
+        const tip = guesses || this.earlyTaps ? 'tipEarly' : outlier ? 'tipOutlier' : change <= -20 ? 'tipSlower' : 'tipEven';
+        return { lines, tip: t(tip) };
+    }
+
     renderTimes() {
+        const fastest = Math.min(...this.times);
+        const slowest = Math.max(...this.times);
         this.timeList.innerHTML = this.times
             .map(
-                (time, index) => `<div class="time-item">
-                    <div class="time-number">${time}</div>
-                    <div class="time-label">${window.i18n?.t?.('results.round') || 'Round'} ${index + 1}</div>
+                (time, index) => `<div class="time-row">
+                    <span class="time-round">${index + 1}</span>
+                    <span class="time-bar"><span style="width:${Math.max(4, (time / slowest) * 100)}%"></span></span>
+                    <strong>${time} ms</strong>
+                    <span class="time-mark">${fastest === slowest ? '' : time === fastest ? window.i18n.t('reading.fastest') : time === slowest ? window.i18n.t('reading.slowest') : ''}</span>
                 </div>`,
             )
             .join('');
