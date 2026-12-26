@@ -1517,3 +1517,4 @@ select:focus-visible {
 .reading-box div + h3 { margin-top: 16px; }
 .study-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--t-accent-ink); }
 .share-section #share-btn { width: 100%; }
+[data-theme="light"] #result-screen .value{color:#007a33}
