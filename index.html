@@ -24,7 +24,9 @@
     <!-- Prefetch app scripts -->
     <link rel="prefetch" href="js/app.js">
     <!-- Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
+    <script>/* A browser that blocks site storage gets a temporary one, so the page still works. */
+(function(){['localStorage','sessionStorage'].forEach(function(n){try{if(window[n])return}catch(e){}var d=Object.create(null);Object.defineProperty(window,n,{configurable:true,value:{getItem:function(k){return k in d?d[k]:null},setItem:function(k,v){d[k]=String(v)},removeItem:function(k){delete d[k]},clear:function(){d=Object.create(null)},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}})})})()</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
     <!-- Open Graph & Social Media Tags -->
     <meta property="og:title" content="Reaction Time Test - Test Your Speed Free | DopaBrain">
